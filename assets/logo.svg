@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="강남입주청소 로고">
+  <rect width="64" height="64" rx="17" fill="#22364F"/>
+  <path d="M13 31.5 L32 15.5 L51 31.5" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.5 29.5 V48 H44.5 V29.5" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 24.2 L33.7 29.5 L39 31.2 L33.7 32.9 L32 38.2 L30.3 32.9 L25 31.2 L30.3 29.5 Z" fill="#F68E09"/>
+  <circle cx="45.5" cy="20.5" r="2.4" fill="#F68E09"/>
+  <circle cx="51" cy="26.5" r="1.5" fill="#F68E09" opacity=".8"/>
+</svg>
