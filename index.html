@@ -1227,14 +1227,12 @@
     <section id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <!--
-          [FormSubmit 연결 자리 — PENDING_SETUP]
-          정식 오픈 전에 FormSubmit 익명 해시 주소를 data-endpoint 에 넣고,
-          action 속성을 같은 주소로 바꾸면 실제 접수로 연결됩니다.
+          [FormSubmit 연결됨 — 익명 해시 엔드포인트]
+          FormSubmit 익명 해시 주소(data-endpoint / action)로 실제 접수됩니다.
           공개 코드에는 어느 메일 주소도 그대로 적지 않습니다.
           _honey 허니팟이 봇 스팸을 조용히 걸러냅니다.
-          현재는 data-endpoint="PENDING_SETUP" 상태라 제출 시 화면 안에서만 검증·미리보기로 동작합니다.
         -->
-        <form id="photo-form" class="form-card photo-form" data-endpoint="PENDING_SETUP" method="POST" enctype="multipart/form-data" novalidate>
+        <form id="photo-form" class="form-card photo-form" data-endpoint="https://formsubmit.co/cdecb81394c2db2874b9dba04094f1b1" action="https://formsubmit.co/cdecb81394c2db2874b9dba04094f1b1" method="POST" enctype="multipart/form-data" novalidate>
           <input type="hidden" name="_subject" value="[강남입주청소] 초간편 상담 접수" />
           <input type="hidden" name="_template" value="table" />
           <input type="hidden" name="_captcha" value="false" />
