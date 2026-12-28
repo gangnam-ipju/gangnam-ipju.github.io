@@ -1,0 +1,149 @@
+/* ── 강남입주청소 v3 · 바람에 살랑이는 햇살 커튼 전체 배경 (4개 페이지 공통) ──
+   화면 전체를 덮는 position: fixed 다층 레이어(사진 · 린넨 베일 · 아침 햇살 · 화이트 미스트).
+   각 레이어의 transform은 assets/ambient.js가 스크롤·포인터·호흡에 맞춰 부드럽게 갱신한다. */
+.ambient-home-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: #FCFEFE;
+  isolation: isolate;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+}
+.ambient-home-bg .ambient-layer {
+  position: absolute;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  pointer-events: none;
+}
+
+/* Layer 1 · 커튼 & 창가 빛 사진 — inset -12% 여백으로 움직여도 모서리가 드러나지 않음 */
+.ambient-photo {
+  inset: -12%;
+  z-index: 1;
+}
+.ambient-photo picture { display: block; width: 100%; height: 100%; }
+.ambient-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 20% 52%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+@media (min-width: 900px) {
+  .ambient-photo img { object-position: 22% 50%; }
+}
+
+/* Layer 2 · 반투명 하얀 린넨 베일 — 커튼 주름처럼 사선·수직 빛결이 은은하게 일렁임 */
+.ambient-sheer {
+  inset: -12%;
+  z-index: 2;
+  overflow: hidden;
+}
+.ambient-sheer::before {
+  content: "";
+  position: absolute;
+  inset: -6%;
+  background:
+    linear-gradient(104deg,
+      rgba(255, 255, 255, 0) 5%,
+      rgba(255, 252, 244, 0.34) 14%,
+      rgba(255, 255, 255, 0) 24% 34%,
+      rgba(255, 252, 244, 0.28) 43%,
+      rgba(255, 255, 255, 0) 53% 64%,
+      rgba(255, 252, 244, 0.3) 73%,
+      rgba(255, 255, 255, 0) 84%),
+    repeating-linear-gradient(93deg,
+      rgba(255, 255, 255, 0) 0,
+      rgba(255, 255, 255, 0.22) 2.6vw,
+      rgba(255, 255, 255, 0) 5.4vw,
+      rgba(226, 241, 247, 0.16) 8.2vw,
+      rgba(255, 255, 255, 0) 11.6vw);
+  animation: ambientSheerBreath 17s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Layer 3 · 은은한 아침 햇살 광선 — 느린 숨쉬기 */
+.ambient-sunbeam {
+  inset: -14%;
+  z-index: 3;
+  overflow: hidden;
+}
+.ambient-sunbeam::before {
+  content: "";
+  position: absolute;
+  inset: -4%;
+  background: linear-gradient(114deg,
+    rgba(255, 252, 244, 0) 4%,
+    rgba(255, 248, 233, 0.5) 11%,
+    rgba(255, 252, 244, 0) 18% 29%,
+    rgba(255, 248, 233, 0.42) 35%,
+    rgba(255, 252, 244, 0) 42% 54%,
+    rgba(255, 248, 233, 0.38) 61%,
+    rgba(255, 252, 244, 0) 69%);
+  -webkit-mask-image: radial-gradient(120% 100% at 76% 0%, #000 0%, rgba(0, 0, 0, 0.7) 42%, rgba(0, 0, 0, 0) 82%);
+  mask-image: radial-gradient(120% 100% at 76% 0%, #000 0%, rgba(0, 0, 0, 0.7) 42%, rgba(0, 0, 0, 0) 82%);
+  animation: ambientBeamBreath 21s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+.ambient-sunbeam::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(48% 38% at 82% 2%, rgba(255, 247, 226, 0.58) 0%, rgba(255, 247, 226, 0) 72%),
+    radial-gradient(52% 44% at 4% 62%, rgba(214, 238, 246, 0.3) 0%, rgba(214, 238, 246, 0) 74%);
+  animation: ambientGlowBreath 19s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Layer 4 · 맑은 화이트-미스트 틴트 — 가독성을 지켜 주는 워시 (0.52~0.64) */
+.ambient-wash {
+  inset: 0;
+  z-index: 4;
+  background: radial-gradient(92% 78% at 50% 34%,
+    rgba(252, 254, 254, 0.62) 0%,
+    rgba(252, 254, 254, 0.56) 55%,
+    rgba(252, 254, 254, 0.52) 100%);
+  will-change: auto;
+}
+
+@keyframes ambientSheerBreath {
+  0%, 100% { transform: translate3d(-1.4%, 0, 0) scale(1.01); opacity: 0.82; }
+  50% { transform: translate3d(1.6%, -0.6%, 0) scale(1.035); opacity: 1; }
+}
+@keyframes ambientBeamBreath {
+  0%, 100% { transform: translate3d(-1.8%, 1.2%, 0) scale(1.02); opacity: 0.62; }
+  50% { transform: translate3d(1.6%, -1.4%, 0) scale(1.05); opacity: 0.95; }
+}
+@keyframes ambientGlowBreath {
+  0%, 100% { opacity: 0.72; }
+  50% { opacity: 1; }
+}
+
+/* 배경 위로 페이지 콘텐츠를 올린다 */
+body > main,
+body > .hero,
+body > .article-hero,
+body > .cta-wrap,
+body > footer,
+body > .site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* 움직임을 줄이는 설정에서는 고요한 햇살 배경만 유지 */
+@media (prefers-reduced-motion: reduce) {
+  .ambient-home-bg .ambient-layer { transform: none !important; }
+  .ambient-sheer::before,
+  .ambient-sunbeam::before,
+  .ambient-sunbeam::after { animation: none !important; }
+}
