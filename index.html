@@ -7,14 +7,17 @@
   <meta name="description" content="서울 강남·서초·송파 입주청소·이사청소·거주청소. 사진 한 장과 평수만 남겨주시면 방문 전 예상 비용부터 안내해 드립니다. 상담 접수 24시간." />
   <meta name="keywords" content="강남입주청소, 강남구입주청소, 강남 청소업체, 입주청소, 입주청소비용, 입주청소업체, 이사청소, 거주청소, 강남·서초·송파 입주청소" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#22364F" />
+  <meta name="theme-color" content="#1F5F73" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:site_name" content="강남입주청소" />
   <meta property="og:title" content="강남입주청소 | 입주·이사·거주 청소" />
   <meta property="og:description" content="사진 한 장과 평수만 남겨주시면 방문 전 예상 비용부터 안내해 드립니다. 강남·서초·송파 출장." />
   <meta property="og:url" content="https://gangnam-ipju.github.io/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg" />
+  <meta property="og:image:alt" content="햇살이 드는 깨끗한 빈 거실 — 강남입주청소 분위기 이미지" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg" />
   <meta name="twitter:title" content="강남입주청소 | 입주·이사·거주 청소" />
   <meta name="twitter:description" content="사진 한 장으로 먼저 안내받는 강남·서초·송파 입주청소." />
   <link rel="canonical" href="https://gangnam-ipju.github.io/" />
@@ -109,26 +112,40 @@
   </script>
 
   <style>
+    /* ── Morning Sunlit Clean Home · 강남입주청소 v2 테마 ─────────── */
     :root {
-      --bg: #F5F3EE;
-      --bg-alt: #FAF9F6;
+      --bg: #FCFEFE;
+      --bg-mist: #F2F8FB;
+      --bg-air: #E8F3F8;
       --card: #FFFFFF;
-      --ink: #22364F;
-      --ink-strong: #17202B;
-      --muted: #46515E;
-      --soft: #667486;
-      --accent: #F68E09;
-      --accent-soft: #FFF1DE;
-      --navy-deep: #182838;
-      --line: #DCE2E8;
-      --line-soft: #EEF1F4;
-      --radius: 22px;
-      --max: 1080px;
+      --glass: rgba(255, 255, 255, 0.82);
+      --ink: #152932;
+      --ink-strong: #0F222B;
+      --muted: #4D6470;
+      --soft: #58707C;
+      --primary: #1F5F73;
+      --primary-hover: #184C5C;
+      --primary-deep: #123C49;
+      --primary-soft: #E7F2F6;
+      --sage: #4F8275;
+      --sage-soft: #EAF4F1;
+      --oak: #B89B7A;
+      --oak-deep: #7C654C;
+      --oak-soft: #F6F0E7;
+      --sun: #E9C98F;
+      --line: #DDE9EF;
+      --line-soft: #EAF2F6;
+      --shadow-sm: 0 6px 18px rgba(21, 41, 50, 0.05), 0 1px 2px rgba(21, 41, 50, 0.04);
+      --shadow-md: 0 18px 44px rgba(21, 41, 50, 0.08), 0 2px 6px rgba(21, 41, 50, 0.04);
+      --shadow-lg: 0 30px 70px rgba(21, 41, 50, 0.11), 0 6px 16px rgba(21, 41, 50, 0.05);
+      --radius: 24px;
+      --max: 1120px;
       --font: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     }
 
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    ::selection { background: #CFE7EF; color: var(--ink-strong); }
     body {
       margin: 0;
       background: var(--bg);
@@ -149,10 +166,10 @@
     img { display: block; }
     a { color: inherit; }
     button { font-family: inherit; }
-    :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
     .skip {
       position: absolute; left: 12px; top: -90px; z-index: 100;
-      background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 10px;
+      background: var(--primary); color: #fff; padding: 12px 18px; border-radius: 12px;
       text-decoration: none; font-weight: 700;
     }
     .skip:focus { top: 12px; }
@@ -160,209 +177,278 @@
     .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
     @media (min-width: 640px) { .wrap { padding: 0 28px; } }
 
-    /* ── 상단 헤더 ───────────────────────────────────── */
+    /* ── 상단 헤더: 맑은 프로스트 글래스 ────────────────── */
     .site-header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(245, 243, 238, 0.9);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
-      transition: box-shadow 0.25s ease, background 0.25s ease;
+      background: rgba(252, 254, 254, 0.72);
+      -webkit-backdrop-filter: blur(18px) saturate(1.25);
+      backdrop-filter: blur(18px) saturate(1.25);
+      border-bottom: 1px solid rgba(221, 233, 239, 0.65);
+      transition: box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
     }
-    .site-header.is-scrolled { background: rgba(245, 243, 238, 0.97); box-shadow: 0 14px 34px rgba(34, 54, 79, 0.08); }
-    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; }
+    .site-header.is-scrolled {
+      background: rgba(252, 254, 254, 0.92);
+      border-bottom-color: rgba(221, 233, 239, 0.95);
+      box-shadow: 0 12px 34px rgba(21, 41, 50, 0.07);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; }
     .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; min-width: 0; }
-    .brand img { width: 38px; height: 38px; flex: 0 0 38px; }
+    .brand img { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 11px; box-shadow: 0 6px 16px rgba(31, 95, 115, 0.22); }
     .brand-text { display: flex; flex-direction: column; min-width: 0; }
-    .brand-name { font-weight: 800; font-size: 20.5px; line-height: 1.15; letter-spacing: 0.01em; color: var(--ink-strong); white-space: nowrap; }
+    .brand-name { font-weight: 800; font-size: 20px; line-height: 1.15; letter-spacing: 0.01em; color: var(--ink-strong); white-space: nowrap; }
     .brand-sub { margin-top: 3px; font-size: 12px; font-weight: 600; line-height: 1.3; color: var(--muted); letter-spacing: 0.01em; white-space: nowrap; }
     .nav-links { display: none; }
     .header-cta {
       display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-      min-height: 44px; padding: 0 17px; border-radius: 12px;
-      background: var(--ink); color: #fff; font-size: 15px; font-weight: 700;
+      min-height: 44px; padding: 0 18px; border-radius: 999px;
+      background: linear-gradient(180deg, #26708A 0%, #1F5F73 100%); color: #fff; font-size: 14.5px; font-weight: 700;
       letter-spacing: 0.015em; text-decoration: none; white-space: nowrap;
-      transition: background 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 10px 22px rgba(31, 95, 115, 0.24);
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .header-cta:hover { background: var(--navy-deep); transform: translateY(-1px); }
+    .header-cta:hover { background: var(--primary-hover); transform: translateY(-1px); box-shadow: 0 14px 26px rgba(31, 95, 115, 0.3); }
     @media (max-width: 380px) {
-      .brand img { width: 34px; height: 34px; flex-basis: 34px; }
-      .brand-name { font-size: 19px; }
+      .brand img { width: 34px; height: 34px; flex-basis: 34px; border-radius: 10px; }
+      .brand-name { font-size: 18.5px; }
       .brand-sub { display: none; }
-      .header-cta { min-height: 42px; padding: 0 14px; font-size: 14px; }
+      .header-cta { min-height: 42px; padding: 0 14px; font-size: 13.5px; }
     }
     @media (min-width: 1024px) {
-      .header-inner { min-height: 76px; }
-      .brand img { width: 42px; height: 42px; flex-basis: 42px; }
-      .brand-name { font-size: 23px; }
+      .header-inner { min-height: 78px; }
+      .brand img { width: 42px; height: 42px; flex-basis: 42px; border-radius: 12px; }
+      .brand-name { font-size: 22.5px; }
       .brand-sub { font-size: 13px; }
-      .nav-links { display: flex; align-items: center; gap: 40px; font-size: 16px; font-weight: 600; color: var(--ink-strong); letter-spacing: 0.015em; }
-      .nav-links a { position: relative; text-decoration: none; padding: 10px 0; }
+      .nav-links { display: flex; align-items: center; gap: 42px; font-size: 15.5px; font-weight: 600; color: var(--ink-strong); letter-spacing: 0.015em; }
+      .nav-links a { position: relative; text-decoration: none; padding: 10px 0; transition: color 0.2s ease; }
       .nav-links a::after {
         content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px;
-        background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: left;
-        transition: transform 0.25s ease;
+        background: linear-gradient(90deg, var(--sage), var(--oak)); border-radius: 2px; transform: scaleX(0); transform-origin: left;
+        transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
       }
+      .nav-links a:hover, .nav-links a:focus-visible { color: var(--primary); }
       .nav-links a:hover::after, .nav-links a:focus-visible::after { transform: scaleX(1); }
-      .header-cta { min-height: 46px; padding: 0 22px; font-size: 15.5px; }
+      .header-cta { min-height: 46px; padding: 0 24px; font-size: 15px; }
     }
 
     /* ── 버튼 ──────────────────────────────────────── */
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
-      min-height: 54px; padding: 0 24px; border: 0; border-radius: 14px;
+      min-height: 54px; padding: 0 27px; border: 0; border-radius: 999px;
       font-family: inherit; font-size: 16px; font-weight: 700; letter-spacing: 0.015em;
       line-height: 1.4; text-align: center; text-decoration: none; cursor: pointer;
-      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, color 0.22s ease;
     }
     .btn:active { transform: translateY(1px) scale(0.985); }
     .btn-primary {
-      background: linear-gradient(180deg, #2A4262 0%, #22364F 100%);
-      color: #fff; box-shadow: 0 14px 28px rgba(34, 54, 79, 0.22);
+      background: linear-gradient(180deg, #26708A 0%, #1F5F73 100%);
+      color: #fff; box-shadow: 0 16px 32px rgba(31, 95, 115, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.18);
     }
-    .btn-primary:hover { background: #182838; box-shadow: 0 18px 32px rgba(34, 54, 79, 0.28); transform: translateY(-2px); }
+    .btn-primary:hover {
+      background: linear-gradient(180deg, #226679 0%, #184C5C 100%);
+      box-shadow: 0 20px 38px rgba(31, 95, 115, 0.32); transform: translateY(-2px);
+    }
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.72); color: var(--ink);
-      border: 1.5px solid #C9D3DE;
+      background: rgba(255, 255, 255, 0.82); color: var(--primary);
+      border: 1.5px solid #C8DEE8; box-shadow: 0 8px 20px rgba(21, 41, 50, 0.05);
     }
-    .btn-secondary:hover { background: #fff; border-color: var(--ink); transform: translateY(-2px); }
-    .btn-ghost { background: #F4F7FA; color: var(--ink); border: 1px solid var(--line); }
-    .btn-ghost:hover { background: #E9EFF5; border-color: #C9D3DE; }
+    .btn-secondary:hover { background: #fff; border-color: var(--primary); transform: translateY(-2px); box-shadow: 0 12px 26px rgba(31, 95, 115, 0.13); }
+    .btn-ghost { background: var(--primary-soft); color: var(--primary); border: 1px solid #CFE3EB; }
+    .btn-ghost:hover { background: #DCECF3; border-color: #B7D6E2; }
     .btn[disabled] { opacity: 0.72; cursor: wait; transform: none; }
 
-    /* ── 히어로 ─────────────────────────────────────── */
+    /* ── 히어로: 햇살이 쏟아지는 창가 ─────────────────── */
     .hero {
       position: relative; overflow: hidden;
       background:
-        radial-gradient(520px 360px at 90% 18%, rgba(246, 142, 9, 0.11) 0%, rgba(246, 142, 9, 0) 68%),
-        linear-gradient(180deg, #FBF7F0 0%, #F6F4F0 44%, #E8EDF3 100%);
-      padding: 42px 0 62px;
+        radial-gradient(820px 520px at 84% -8%, rgba(233, 201, 143, 0.34) 0%, rgba(233, 201, 143, 0) 62%),
+        radial-gradient(720px 540px at -8% 42%, rgba(166, 214, 232, 0.34) 0%, rgba(166, 214, 232, 0) 66%),
+        linear-gradient(180deg, #FFFFFF 0%, #F4FAFD 54%, #EAF4F9 100%);
+      padding: 30px 0 46px;
     }
+    /* 은은한 아침 햇살 줄기 (아주 천천히 흔들림) */
     .hero::before {
-      content: ""; position: absolute; left: -130px; bottom: -190px; width: 420px; height: 420px;
-      border-radius: 50%; background: radial-gradient(closest-side, rgba(210, 222, 235, 0.65), rgba(210, 222, 235, 0));
+      content: ""; position: absolute; z-index: 0; left: -14%; right: -14%; top: -30%; height: 150%;
+      background: linear-gradient(112deg,
+        rgba(255, 255, 255, 0) 8%,
+        rgba(255, 255, 255, 0.62) 13%,
+        rgba(255, 255, 255, 0) 20% 30%,
+        rgba(255, 255, 255, 0.5) 35%,
+        rgba(255, 255, 255, 0) 42% 55%,
+        rgba(255, 255, 255, 0.42) 60%,
+        rgba(255, 255, 255, 0) 68%);
+      pointer-events: none;
+      animation: beamDrift 18s ease-in-out infinite alternate;
+    }
+    .hero::after {
+      content: ""; position: absolute; z-index: 0; right: -140px; bottom: -220px; width: 480px; height: 480px;
+      border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(233, 201, 143, 0.2), rgba(233, 201, 143, 0));
       pointer-events: none;
     }
-    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
+    @keyframes beamDrift {
+      0% { transform: translateX(-2.2%) }
+      100% { transform: translateX(2.4%) }
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
     .hero-copy { min-width: 0; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px;
+      padding: 6px 14px 6px 11px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72); border: 1px solid var(--line);
+      font-size: 13px; font-weight: 700; line-height: 1.5; letter-spacing: 0.03em; color: var(--primary);
+      box-shadow: 0 4px 14px rgba(21, 41, 50, 0.04);
+    }
+    .hero-eyebrow::before {
+      content: ""; width: 9px; height: 9px; flex: 0 0 9px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #F7E4BC 0%, #DDB57C 70%, #C79A63 100%);
+      box-shadow: 0 0 0 3px rgba(233, 201, 143, 0.28);
+    }
     .hero h1 {
-      font-weight: 800; font-size: clamp(28px, 8vw, 34px); line-height: 1.44;
-      letter-spacing: 0.008em; color: var(--ink-strong); margin: 0 0 16px;
+      font-weight: 800; font-size: clamp(31px, 8.6vw, 38px); line-height: 1.36;
+      letter-spacing: -0.005em; color: var(--ink-strong); margin: 0 0 14px;
     }
     .hero h1 em {
-      font-style: normal; color: var(--ink); text-decoration: underline;
-      text-decoration-color: var(--accent); text-decoration-thickness: 4px; text-underline-offset: 7px;
+      font-style: normal; color: var(--primary);
+      background-image: linear-gradient(180deg, transparent 64%, rgba(233, 201, 143, 0.55) 64%);
+      background-repeat: no-repeat;
+      padding: 0 2px;
     }
-    .hero-trust-sub { margin: 0 0 28px; font-size: 15.5px; font-weight: 600; line-height: 1.7; letter-spacing: 0.02em; color: var(--muted); }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-trust-sub { margin: 0 0 24px; max-width: 460px; font-size: 15.5px; font-weight: 500; line-height: 1.72; letter-spacing: 0.02em; color: var(--muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .hero-actions .btn { flex: 1 1 100%; }
     .hero-actions .btn-primary { min-height: 58px; font-size: 16.5px; }
-    .hero-art { position: relative; margin: 0; max-width: 430px; width: 100%; justify-self: center; }
+    .hero-art { position: relative; margin: 0; width: 100%; min-width: 0; }
     .hero-art::before {
-      content: ""; position: absolute; z-index: 0; inset: 2% 0 12%;
-      background: radial-gradient(closest-side, rgba(255, 224, 178, 0.48) 0%, rgba(255, 224, 178, 0.14) 52%, rgba(255, 224, 178, 0) 78%);
-      border-radius: 52% 48% 56% 44% / 46% 54% 46% 54%; transform: rotate(-5deg); pointer-events: none;
+      content: ""; position: absolute; z-index: 0; inset: -8% -6% 4% -6%;
+      background: radial-gradient(closest-side, rgba(233, 201, 143, 0.4) 0%, rgba(233, 201, 143, 0) 74%);
+      border-radius: 50%; pointer-events: none;
     }
-    .art-open { position: relative; z-index: 1; }
-    .art-open svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 20px 32px rgba(23, 32, 43, 0.14)); }
-    .hero-bubble { animation: bubbleFloat 5.2s ease-in-out infinite; transform-origin: center; }
-    .hero-bubble:nth-of-type(2) { animation-delay: 1.6s; animation-duration: 6s; }
-    .art-plate { position: relative; z-index: 1; margin-top: 24px; text-align: center; }
-    .art-plate b { display: block; font-weight: 800; font-size: 20px; line-height: 1.42; letter-spacing: 0.01em; color: var(--ink-strong); }
-    .art-plate span { display: block; margin-top: 8px; font-size: 15.5px; font-weight: 500; line-height: 1.65; color: var(--muted); }
-    @keyframes bubbleFloat {
-      0%, 100% { transform: translateY(0) scale(1); opacity: 0.9; }
-      50% { transform: translateY(-8px) scale(1.06); opacity: 1; }
+    .hero-photo {
+      position: relative; z-index: 1; overflow: hidden; border-radius: 26px;
+      border: 1px solid rgba(221, 233, 239, 0.95); background: var(--bg-air);
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-photo picture { display: block; }
+    .hero-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .hero-photo::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0) 58%, rgba(15, 34, 43, 0.26) 100%);
+    }
+    .hero-photo-cap {
+      position: absolute; z-index: 2; left: 14px; bottom: 14px;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(255, 255, 255, 0.9);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+      font-size: 12.5px; font-weight: 600; line-height: 1.4; letter-spacing: 0.01em; color: var(--ink);
+      box-shadow: 0 6px 18px rgba(15, 34, 43, 0.14);
     }
     @media (min-width: 640px) {
       .hero-actions .btn { flex: 0 1 auto; }
     }
     @media (min-width: 960px) {
-      .hero { padding: 72px 0 88px; }
-      .hero-grid { grid-template-columns: 1.06fr 0.94fr; gap: 46px; }
-      .hero h1 { font-size: 52px; line-height: 1.42; margin-bottom: 20px; }
-      .hero-trust-sub { font-size: 17px; margin-bottom: 34px; }
-      .hero-actions .btn-primary { min-height: 62px; padding: 0 30px; font-size: 17px; }
-      .hero-art { max-width: 470px; }
-      .art-plate b { font-size: 22px; }
-      .art-plate span { font-size: 16px; }
+      .hero { padding: 66px 0 82px; }
+      .hero-grid { grid-template-columns: 1.02fr 0.98fr; gap: 54px; }
+      .hero h1 { font-size: 53px; line-height: 1.34; margin-bottom: 18px; }
+      .hero-trust-sub { font-size: 17px; margin-bottom: 32px; }
+      .hero-actions .btn-primary { min-height: 62px; padding: 0 34px; font-size: 17px; }
+      .hero-actions .btn-secondary { min-height: 62px; padding: 0 30px; font-size: 16.5px; }
+      .hero-photo { border-radius: 30px; }
+      .hero-photo-cap { left: 18px; bottom: 18px; font-size: 13px; padding: 7px 14px; }
     }
 
     /* 히어로 아래 신뢰 바 */
-    .hero-trust { background: linear-gradient(180deg, #E8EDF3 0%, #F5F3EE 100%); }
+    .hero-trust { background: linear-gradient(180deg, #EAF4F9 0%, #F5FBFD 100%); }
     .hero-trust-inner {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-      gap: 4px 0; padding: 18px 0 22px;
-      font-size: 14.5px; font-weight: 600; letter-spacing: 0.02em; line-height: 1.6; color: var(--muted); text-align: center;
+      gap: 8px 10px; padding: 14px 0 24px;
+      font-size: 13.5px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.5; color: var(--primary); text-align: center;
     }
-    .hero-trust-inner span { display: inline-flex; align-items: center; gap: 8px; padding: 2px 16px; white-space: nowrap; }
-    .hero-trust-inner span::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: var(--accent); }
-    @media (min-width: 760px) { .hero-trust-inner { gap: 0; font-size: 15.5px; } .hero-trust-inner span { padding: 2px 26px; } }
+    .hero-trust-inner span {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 15px;
+      border-radius: 999px; background: rgba(255, 255, 255, 0.8); border: 1px solid var(--line);
+      white-space: nowrap; box-shadow: 0 4px 14px rgba(21, 41, 50, 0.04);
+    }
+    .hero-trust-inner span::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: var(--sage); }
+    @media (min-width: 760px) { .hero-trust-inner { gap: 10px 12px; font-size: 14.5px; padding: 16px 0 28px; } .hero-trust-inner span { padding: 9px 20px; } }
 
     /* ── 섹션 공통 ─────────────────────────────────── */
-    section { padding: 84px 0; }
-    @media (min-width: 960px) { section { padding: 110px 0; } }
-    .sec-head { margin-bottom: 40px; }
+    section { padding: 76px 0; }
+    @media (min-width: 960px) { section { padding: 104px 0; } }
+    .sec-head { margin-bottom: 36px; }
+    .sec-kicker {
+      display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px;
+      font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #3E7265;
+    }
+    .sec-kicker::before { content: ""; width: 26px; height: 1.5px; border-radius: 2px; background: linear-gradient(90deg, var(--sage), rgba(79, 130, 117, 0.15)); }
     .sec-head h2 {
-      font-weight: 800; font-size: 27px; line-height: 1.42; letter-spacing: 0.008em;
+      font-weight: 800; font-size: 27px; line-height: 1.42; letter-spacing: -0.002em;
       color: var(--ink-strong); margin: 0 0 14px;
     }
-    .sec-head p { margin: 0; max-width: 640px; color: var(--muted); font-size: 16.5px; font-weight: 500; line-height: 1.82; }
+    .sec-head p { margin: 0; max-width: 640px; color: var(--muted); font-size: 16px; font-weight: 500; line-height: 1.8; }
     .sec-head.center { text-align: center; }
+    .sec-head.center .sec-kicker { justify-content: center; }
+    .sec-head.center .sec-kicker::before { display: none; }
     .sec-head.center p { margin-left: auto; margin-right: auto; }
     @media (min-width: 960px) {
-      .sec-head { margin-bottom: 50px; }
-      .sec-head h2 { font-size: 36px; }
-      .sec-head p { font-size: 17px; }
+      .sec-head { margin-bottom: 48px; }
+      .sec-head h2 { font-size: 37px; }
+      .sec-head p { font-size: 16.5px; }
     }
 
-    #services { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%); }
-    #symptoms { background: linear-gradient(180deg, var(--bg-alt) 0%, var(--bg) 100%); }
-    #process { background: linear-gradient(180deg, var(--bg) 0%, #F6F5F1 100%); }
-    #tips { background: linear-gradient(180deg, #F6F5F1 0%, var(--bg-alt) 100%); }
-    #contact { background: linear-gradient(180deg, #EEF2F6 0%, #E9EFF5 72%, #F5F3EE 100%); }
-    #faq { background: var(--bg); }
-    #area { background: linear-gradient(180deg, var(--bg) 0%, #ECF0F5 72%, #E3E9F0 100%); padding: 64px 0 82px; }
+    #services { background: linear-gradient(180deg, #F5FAFD 0%, #FCFEFE 70%); }
+    #symptoms { background: linear-gradient(180deg, #FCFEFE 0%, #F2F8FB 22%, #F2F8FB 100%); }
+    #process { background: linear-gradient(180deg, #F2F8FB 0%, #F8FCFE 100%); }
+    #tips { background: linear-gradient(180deg, #F8FCFE 0%, #FFFFFF 100%); }
+    #contact { background: linear-gradient(180deg, #FFFFFF 0%, #EAF5F9 56%, #EFF8FB 100%); }
+    #faq { background: linear-gradient(180deg, #EFF8FB 0%, #FCFEFE 100%); }
+    #area { background: linear-gradient(180deg, #FCFEFE 0%, #E8F3F8 100%); padding: 60px 0 84px; }
 
     /* ── 서비스 안내: 현장 사진 준비 중 + 작업 범위 ───── */
     .photo-pending {
-      display: grid; grid-template-columns: 1fr; gap: 18px; align-items: center;
-      background: var(--card); border: 1px solid var(--line); border-radius: 24px;
-      padding: 24px 22px; margin-bottom: 28px;
-      box-shadow: 0 12px 34px rgba(34, 54, 79, 0.05);
+      display: grid; grid-template-columns: 1fr; gap: 16px; align-items: center;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(242, 249, 252, 0.9) 100%);
+      border: 1px solid var(--line); border-radius: 26px;
+      padding: 24px 22px; margin-bottom: 26px;
+      box-shadow: var(--shadow-sm);
     }
-    .photo-pending-art { width: 112px; height: 96px; justify-self: center; }
+    .photo-pending-art { width: 108px; height: 90px; justify-self: center; }
     .photo-pending-art svg { display: block; width: 100%; height: 100%; }
     .photo-pending h3 { font-size: 19.5px; font-weight: 800; line-height: 1.45; margin: 0 0 6px; color: var(--ink-strong); text-align: center; }
     .photo-pending p { margin: 0 0 4px; font-size: 15.5px; line-height: 1.75; color: var(--muted); text-align: center; }
-    .photo-pending .pending-lead { font-weight: 700; color: var(--ink); }
+    .photo-pending .pending-lead { font-weight: 700; color: var(--primary); }
     .photo-pending-cta {
       justify-self: center; display: inline-flex; align-items: center; justify-content: center;
-      min-height: 44px; padding: 0 20px; border-radius: 999px;
-      background: #F3F6F9; color: var(--ink); font-size: 14.5px; font-weight: 700; text-decoration: none;
-      white-space: nowrap; transition: background 0.2s ease, transform 0.2s ease;
+      min-height: 46px; padding: 0 22px; border-radius: 999px;
+      background: var(--primary-soft); color: var(--primary); border: 1px solid #CFE3EB;
+      font-size: 14.5px; font-weight: 700; text-decoration: none; white-space: nowrap;
+      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
     }
-    .photo-pending-cta:hover { background: #E7EEF5; transform: translateY(-1px); }
+    .photo-pending-cta:hover { background: #DCECF3; border-color: #B7D6E2; transform: translateY(-1px); }
     @media (min-width: 760px) {
-      .photo-pending { grid-template-columns: 122px 1fr auto; gap: 24px; padding: 28px 34px; }
+      .photo-pending { grid-template-columns: 116px 1fr auto; gap: 24px; padding: 28px 34px; }
       .photo-pending h3, .photo-pending p { text-align: left; }
       .photo-pending-cta { justify-self: end; }
     }
 
     .scope-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
     .scope-card {
-      background: var(--card); border: 1px solid var(--line-soft); border-radius: 22px;
-      padding: 26px 22px 24px; box-shadow: 0 12px 30px rgba(34, 54, 79, 0.05);
+      background: var(--card); border: 1px solid var(--line-soft); border-radius: 24px;
+      padding: 26px 22px 24px; box-shadow: var(--shadow-sm);
+      transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease;
     }
+    .scope-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: #CDE2EB; }
     .scope-ico {
-      width: 62px; height: 62px; border-radius: 19px; background: #F2F6FA;
+      width: 62px; height: 62px; border-radius: 19px;
+      background: linear-gradient(160deg, #EAF5F9 0%, #F7FBFC 100%); border: 1px solid var(--line-soft);
       display: grid; place-items: center; margin-bottom: 16px;
     }
-    .scope-ico svg { width: 52px; height: 52px; display: block; }
+    .scope-ico svg { width: 50px; height: 50px; display: block; }
     .scope-card h3 { font-size: 20px; font-weight: 800; line-height: 1.45; margin: 0 0 7px; color: var(--ink-strong); }
     .scope-card > p { margin: 0 0 16px; font-size: 15.5px; font-weight: 500; line-height: 1.75; color: var(--muted); }
     .scope-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
     .scope-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 500; line-height: 1.6; color: var(--ink); }
-    .scope-list li::before { content: ""; width: 6px; height: 6px; margin-top: 9px; flex: 0 0 6px; border-radius: 50%; background: var(--accent); }
+    .scope-list li::before { content: ""; width: 6px; height: 6px; margin-top: 9px; flex: 0 0 6px; border-radius: 50%; background: var(--oak); }
     @media (min-width: 860px) {
       .scope-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
       .scope-card { padding: 30px 26px 28px; }
@@ -370,30 +456,31 @@
 
     .billing {
       margin-top: 24px; display: grid; grid-template-columns: 1fr; gap: 14px;
-      background: linear-gradient(135deg, #EFF3F7 0%, #FBF7F1 100%);
-      border-radius: 22px; padding: 24px 22px;
+      background: linear-gradient(135deg, rgba(231, 242, 246, 0.92) 0%, rgba(246, 240, 231, 0.72) 100%);
+      border: 1px solid rgba(221, 233, 239, 0.9);
+      border-radius: 24px; padding: 24px 22px;
     }
     .billing-title { display: flex; align-items: center; gap: 10px; }
     .billing-title svg { width: 28px; height: 28px; flex: 0 0 28px; }
     .billing-title h3 { margin: 0; font-size: 18.5px; font-weight: 800; line-height: 1.45; color: var(--ink-strong); }
     .billing-items { display: grid; grid-template-columns: 1fr; gap: 10px; }
     .billing-item { display: flex; align-items: flex-start; gap: 9px; font-size: 15px; font-weight: 600; line-height: 1.6; color: var(--ink); }
-    .billing-item::before { content: ""; width: 7px; height: 7px; margin-top: 8px; flex: 0 0 7px; border-radius: 50%; background: var(--ink); }
+    .billing-item::before { content: ""; width: 7px; height: 7px; margin-top: 8px; flex: 0 0 7px; border-radius: 50%; background: var(--sage); }
     @media (min-width: 860px) {
       .billing { grid-template-columns: 1fr 1.55fr; align-items: center; gap: 24px; padding: 24px 30px; }
-      .billing-items { grid-template-columns: 1fr; border-left: 1px solid rgba(34, 54, 79, 0.12); padding-left: 24px; }
+      .billing-items { grid-template-columns: 1fr; border-left: 1px solid rgba(31, 95, 115, 0.12); padding-left: 24px; }
     }
 
     /* ── 증상·상황 카드 6 ───────────────────────────── */
     .sx-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .sx-card {
       display: flex; flex-direction: column; align-items: center; text-align: center;
-      background: var(--card); border: 1px solid var(--line-soft); border-radius: 20px;
+      background: var(--card); border: 1px solid var(--line-soft); border-radius: 22px;
       padding: 18px 10px 18px; text-decoration: none; color: inherit;
-      box-shadow: 0 10px 24px rgba(34, 54, 79, 0.045);
-      transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease;
     }
-    .sx-card:hover, .sx-card:focus-visible { transform: translateY(-5px); box-shadow: 0 18px 36px rgba(34, 54, 79, 0.11); border-color: #D3DDE8; }
+    .sx-card:hover, .sx-card:focus-visible { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: #C7DEE8; }
     .sx-card:active { transform: translateY(-1px) scale(0.99); }
     .sx-art { display: block; width: 88px; height: 88px; margin-bottom: 10px; }
     .sx-art svg { display: block; width: 100%; height: 100%; overflow: visible; transition: transform 0.3s ease; }
@@ -411,36 +498,39 @@
 
     .check-link {
       display: flex; align-items: center; flex-wrap: wrap; gap: 12px 14px;
-      margin-top: 24px; padding: 18px 20px; border-radius: 20px;
-      background: linear-gradient(135deg, #FFFFFF 0%, #F3F7FB 100%);
-      border: 1px solid #DDE6EF; text-decoration: none; color: inherit;
-      box-shadow: 0 12px 30px rgba(34, 54, 79, 0.06);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      margin-top: 24px; padding: 18px 20px; border-radius: 22px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(234, 245, 249, 0.9) 100%);
+      border: 1px solid #D3E5ED; text-decoration: none; color: inherit;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
     }
-    .check-link:hover, .check-link:focus-visible { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(34, 54, 79, 0.11); }
-    .check-ico { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 14px; background: #EAF1F8; display: grid; place-items: center; }
+    .check-link:hover, .check-link:focus-visible { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: #B7D6E2; }
+    .check-ico { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 14px; background: var(--primary-soft); display: grid; place-items: center; }
     .check-ico svg { width: 30px; height: 30px; display: block; }
     .check-txt { flex: 1 1 150px; min-width: 0; font-size: 15.5px; font-weight: 500; line-height: 1.65; color: var(--muted); }
     .check-txt b { color: var(--ink-strong); font-weight: 800; }
     .check-go {
       margin-left: auto; display: inline-flex; align-items: center; justify-content: center;
-      min-height: 42px; padding: 0 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; font-size: 14.5px; font-weight: 700; white-space: nowrap;
+      min-height: 44px; padding: 0 20px; border-radius: 999px;
+      background: var(--primary); color: #fff; font-size: 14.5px; font-weight: 700; white-space: nowrap;
+      box-shadow: 0 8px 18px rgba(31, 95, 115, 0.2);
       transition: background 0.2s ease;
     }
-    .check-link:hover .check-go { background: var(--navy-deep); }
+    .check-link:hover .check-go { background: var(--primary-hover); }
     .sx-more { margin-top: 20px; text-align: center; font-size: 14.5px; font-weight: 600; }
-    .sx-more a { color: var(--muted); text-decoration: underline; text-decoration-color: #B9C5D2; text-underline-offset: 4px; }
-    .sx-more a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+    .sx-more a { color: var(--muted); text-decoration: underline; text-decoration-color: #B9CFD9; text-underline-offset: 4px; }
+    .sx-more a:hover { color: var(--primary); text-decoration-color: var(--oak); }
 
     /* ── 이용 순서 4단계 ───────────────────────────── */
     .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 14px; }
     .step {
-      background: rgba(255, 255, 255, 0.76); border: 1px solid var(--line-soft);
-      border-radius: 20px; padding: 22px 20px 22px;
+      background: rgba(255, 255, 255, 0.86); border: 1px solid var(--line-soft);
+      border-radius: 22px; padding: 22px 20px 22px; box-shadow: var(--shadow-sm);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
     }
-    .step-no { display: block; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 10px; }
-    .step-art { display: block; width: 68px; height: 68px; margin-bottom: 12px; }
+    .step:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: #CDE2EB; }
+    .step-no { display: block; font-size: 13px; font-weight: 800; letter-spacing: 0.12em; color: #3E7265; margin-bottom: 10px; }
+    .step-art { display: block; width: 66px; height: 66px; margin-bottom: 12px; }
     .step-art svg { display: block; width: 100%; height: 100%; overflow: visible; }
     .step-title { display: block; font-size: 18px; font-weight: 800; line-height: 1.45; color: var(--ink-strong); margin-bottom: 5px; }
     .step-line { display: block; font-size: 15px; font-weight: 500; line-height: 1.7; color: var(--muted); }
@@ -449,20 +539,22 @@
 
     /* ── 현장 노트 + 4줄 확인 카드 ───────────────────── */
     .note-intro {
-      background: rgba(255, 255, 255, 0.7); border-radius: 20px; padding: 22px 22px;
+      background: linear-gradient(135deg, rgba(234, 244, 241, 0.85) 0%, rgba(247, 251, 252, 0.9) 100%);
+      border: 1px solid rgba(221, 233, 239, 0.85);
+      border-radius: 22px; padding: 22px 22px;
       margin-bottom: 18px; font-size: 15.5px; font-weight: 500; line-height: 1.8; color: var(--muted);
     }
     .note-intro b { color: var(--ink-strong); font-weight: 800; }
     .save-card {
-      background: var(--card); border: 1px solid var(--line-soft); border-radius: 24px;
-      padding: 26px 22px 24px; box-shadow: 0 16px 40px rgba(34, 54, 79, 0.07);
+      background: var(--card); border: 1px solid var(--line-soft); border-radius: 26px;
+      padding: 26px 22px 24px; box-shadow: var(--shadow-md);
     }
     .save-card h3 { font-size: 20px; font-weight: 800; line-height: 1.45; margin: 0 0 20px; color: var(--ink-strong); }
     .save-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
     .save-list li { display: flex; align-items: flex-start; gap: 12px; }
     .save-no {
       width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%;
-      background: #EAF1F8; color: var(--ink); font-size: 13.5px; font-weight: 800;
+      background: var(--primary-soft); color: var(--primary); font-size: 13.5px; font-weight: 800;
       display: grid; place-items: center; margin-top: 2px;
     }
     .save-list p { margin: 0; font-size: 15.5px; font-weight: 500; line-height: 1.7; color: var(--muted); }
@@ -471,40 +563,55 @@
     .save-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .save-btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 48px; padding: 0 20px; border-radius: 13px; border: 0;
+      min-height: 48px; padding: 0 22px; border-radius: 999px; border: 0;
       font-size: 15px; font-weight: 700; letter-spacing: 0.015em; cursor: pointer;
-      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .save-btn svg { width: 18px; height: 18px; flex: 0 0 18px; }
     .save-btn:active { transform: translateY(1px) scale(0.985); }
-    .save-btn-primary { background: var(--ink); color: #fff; }
-    .save-btn-primary:hover { background: var(--navy-deep); }
-    .save-btn-ghost { background: #F4F7FA; color: var(--ink); border: 1px solid var(--line); }
-    .save-btn-ghost:hover { background: #E9EFF5; border-color: #C9D3DE; }
-    .save-toast { min-height: 22px; margin: 12px 0 0; font-size: 14px; font-weight: 700; color: var(--ink); opacity: 0; transform: translateY(4px); transition: opacity 0.2s ease, transform 0.2s ease; }
+    .save-btn-primary { background: linear-gradient(180deg, #26708A 0%, #1F5F73 100%); color: #fff; box-shadow: 0 10px 22px rgba(31, 95, 115, 0.22); }
+    .save-btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
+    .save-btn-ghost { background: var(--primary-soft); color: var(--primary); border: 1px solid #CFE3EB; }
+    .save-btn-ghost:hover { background: #DCECF3; border-color: #B7D6E2; }
+    .save-toast { min-height: 22px; margin: 12px 0 0; font-size: 14px; font-weight: 700; color: var(--primary); opacity: 0; transform: translateY(4px); transition: opacity 0.2s ease, transform 0.2s ease; }
     .save-toast.is-on { opacity: 1; transform: translateY(0); }
     @media (min-width: 720px) { .save-card { padding: 34px 36px 32px; } .save-list { gap: 16px; } .save-list p { font-size: 16.5px; } .save-card h3 { font-size: 22px; } }
-    @media (min-width: 900px) {
-      #tips .wrap { display: grid; grid-template-columns: 1fr; }
-    }
 
-    /* ── 인터루드 (여백) ────────────────────────────── */
-    .interlude {
-      background: linear-gradient(180deg, var(--bg-alt) 0%, #F3F5F7 54%, #EEF2F6 100%);
-      padding: 46px 0 58px; text-align: center;
+    /* ── 인터루드: 창가의 빛 (분위기 이미지 밴드) ───────── */
+    .interlude { background: #FFFFFF; padding: 18px 0 34px; }
+    .interlude-band { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 640px) { .interlude-band { padding: 0 28px; } }
+    .interlude-frame {
+      position: relative; overflow: hidden; border-radius: 26px;
+      border: 1px solid var(--line); box-shadow: var(--shadow-md); background: var(--bg-air);
     }
-    .interlude-inner { max-width: 520px; margin: 0 auto; padding: 0 20px; }
-    .interlude-art { display: block; width: 100%; max-width: 360px; margin: 0 auto 10px; height: auto; }
-    .interlude-cap { margin: 0; font-size: 15.5px; font-weight: 500; line-height: 1.75; color: var(--muted); letter-spacing: 0.02em; }
-    .il-glow { animation: breathe 5.8s ease-in-out infinite; transform-origin: center; }
-    @keyframes breathe { 0%, 100% { opacity: 0.78; transform: scale(0.98); } 50% { opacity: 1; transform: scale(1.05); } }
-    @media (min-width: 960px) { .interlude { padding: 66px 0 80px; } }
+    .interlude-frame img { width: 100%; height: clamp(150px, 26vw, 300px); object-fit: cover; object-position: center 44%; }
+    .interlude-frame::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0) 42%, rgba(15, 34, 43, 0.46) 100%);
+    }
+    .interlude-cap {
+      position: absolute; z-index: 2; left: 16px; right: 16px; bottom: 14px; margin: 0;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
+      font-size: 14.5px; font-weight: 600; line-height: 1.55; letter-spacing: 0.02em; color: #fff;
+      text-shadow: 0 1px 10px rgba(15, 34, 43, 0.35);
+    }
+    .interlude-cap b {
+      display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88); color: var(--primary);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.02em; text-shadow: none;
+    }
+    @media (min-width: 960px) {
+      .interlude { padding: 26px 0 44px; }
+      .interlude-frame { border-radius: 30px; }
+      .interlude-cap { left: 26px; bottom: 22px; font-size: 16px; }
+    }
 
     /* ── 초간편 사진 접수 폼 ────────────────────────── */
-    #contact .wrap { max-width: 860px; }
+    #contact .wrap { max-width: 880px; }
     .form-card {
-      margin: 0 auto; background: var(--card); border-radius: 26px;
-      padding: 28px 22px 26px; box-shadow: 0 22px 56px rgba(34, 54, 79, 0.1);
+      margin: 0 auto; background: var(--card); border-radius: 28px;
+      padding: 28px 22px 26px; box-shadow: var(--shadow-lg);
       border: 1px solid var(--line-soft);
     }
     .pf-title {
@@ -512,71 +619,71 @@
       font-size: 24px; font-weight: 800; line-height: 1.4; letter-spacing: 0.01em;
       color: var(--ink-strong); margin: 0 0 8px;
     }
-    .pf-title::before { content: ""; width: 6px; height: 30px; flex: 0 0 6px; border-radius: 3px; background: var(--accent); }
+    .pf-title::before { content: ""; width: 6px; height: 28px; flex: 0 0 6px; border-radius: 3px; background: linear-gradient(180deg, var(--sage), var(--oak)); }
     .pf-lead { margin: 0 0 22px 18px; font-size: 15.5px; font-weight: 500; line-height: 1.7; color: var(--muted); }
     .pf-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
     .field { min-width: 0; }
     .field-full { grid-column: 1 / -1; }
     .field label, .field .field-label { display: block; font-size: 15.5px; font-weight: 700; color: var(--ink-strong); margin-bottom: 8px; line-height: 1.5; }
-    .req-star { color: #DC2626; font-size: 15px; font-weight: 800; line-height: 1; }
+    .req-star { color: #B4533A; font-size: 15px; font-weight: 800; line-height: 1; }
     .opt-tag {
       display: inline-flex; align-items: center; margin-left: 6px; vertical-align: 1px;
-      padding: 2px 9px; border-radius: 999px; background: #F1F5F9; color: var(--soft);
+      padding: 2px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--soft);
       font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
     }
     .field input[type="text"], .field input[type="tel"], .field select {
-      width: 100%; min-height: 54px; padding: 0 16px; border: 1.5px solid #D5DDE6; border-radius: 14px;
-      background: #FCFDFE; color: var(--ink-strong); font-family: inherit; font-size: 16px; font-weight: 500; letter-spacing: 0.01em;
+      width: 100%; min-height: 54px; padding: 0 16px; border: 1.5px solid #D2E2EA; border-radius: 14px;
+      background: #FAFDFE; color: var(--ink-strong); font-family: inherit; font-size: 16px; font-weight: 500; letter-spacing: 0.01em;
       transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
       -webkit-appearance: none; appearance: none;
     }
     .field select {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2322364F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231F5F73' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
       background-repeat: no-repeat; background-position: right 16px center; padding-right: 44px;
     }
-    .field input::placeholder { color: #7B8794; opacity: 1; }
-    .field input:focus, .field select:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 4px rgba(34, 54, 79, 0.12); background: #fff; }
-    .field input.is-prefilled, .field select.is-prefilled { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(246, 142, 9, 0.18); background: #FFFBF4; }
+    .field input::placeholder { color: #5C7480; opacity: 1; }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px rgba(31, 95, 115, 0.13); background: #fff; }
+    .field input.is-prefilled, .field select.is-prefilled { border-color: var(--oak); box-shadow: 0 0 0 4px rgba(184, 155, 122, 0.22); background: #FDF9F2; }
 
     .photo-drop {
       display: flex !important; flex-direction: column; align-items: center; justify-content: center; text-align: center;
       gap: 6px; min-height: 138px; padding: 20px 16px; margin-bottom: 0 !important;
-      border: 2px dashed #C9D5E1; border-radius: 18px; background: #F8FAFC; cursor: pointer;
+      border: 2px dashed #BCD6E1; border-radius: 18px; background: #F7FBFC; cursor: pointer;
       transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
     }
-    .photo-drop:hover, .photo-drop:focus-within { border-color: var(--ink); background: #F2F7FB; }
+    .photo-drop:hover, .photo-drop:focus-within { border-color: var(--primary); background: #EEF7FA; }
     .photo-drop input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; pointer-events: none; }
-    .photo-drop .pd-icon { display: block; width: 38px; height: 38px; color: var(--ink); }
+    .photo-drop .pd-icon { display: block; width: 38px; height: 38px; color: var(--primary); }
     .photo-drop .pd-icon svg { display: block; width: 100%; height: 100%; }
     .photo-drop b { font-size: 17px; font-weight: 800; line-height: 1.45; color: var(--ink-strong); }
     .photo-drop .pd-sub { font-size: 14.5px; font-weight: 500; line-height: 1.65; color: var(--muted); }
-    .photo-preview { display: none; align-items: center; gap: 12px; margin-top: 12px; padding: 12px; border-radius: 14px; background: #F4F7FA; border: 1px solid var(--line-soft); }
+    .photo-preview { display: none; align-items: center; gap: 12px; margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--bg-mist); border: 1px solid var(--line-soft); }
     .photo-preview.show { display: flex; }
-    .photo-preview img { width: 62px; height: 62px; flex: 0 0 62px; border-radius: 10px; object-fit: cover; background: #E6EDF4; }
+    .photo-preview img { width: 62px; height: 62px; flex: 0 0 62px; border-radius: 10px; object-fit: cover; background: #D9EAF1; }
     .photo-meta { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
     .photo-meta b { font-size: 14.5px; font-weight: 700; color: var(--ink-strong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .photo-meta span { font-size: 13px; font-weight: 500; color: var(--soft); line-height: 1.5; }
     .photo-clear {
       flex: 0 0 auto; min-height: 38px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line);
-      background: #fff; color: var(--ink); font-size: 13.5px; font-weight: 700; cursor: pointer;
+      background: #fff; color: var(--primary); font-size: 13.5px; font-weight: 700; cursor: pointer;
     }
-    .photo-clear:hover { border-color: var(--ink); }
+    .photo-clear:hover { border-color: var(--primary); }
 
     .pf-optional { margin-top: 18px; }
     .form-err {
-      display: none; margin-top: 16px; padding: 13px 16px; border-radius: 12px;
-      background: #FFF4E5; border: 1px solid #F3C48B; color: #7A4100; font-size: 14.5px; font-weight: 600; line-height: 1.6;
+      display: none; margin-top: 16px; padding: 13px 16px; border-radius: 14px;
+      background: #FDF4EC; border: 1px solid #E8C39E; color: #7A4100; font-size: 14.5px; font-weight: 600; line-height: 1.6;
     }
     .form-err.show { display: block; }
     .form-actions { margin-top: 22px; }
     .form-actions .btn { width: 100%; min-height: 56px; font-size: 16.5px; }
     .form-sending {
       display: none; align-items: center; gap: 10px; margin-top: 16px; padding: 13px 16px;
-      border-radius: 12px; background: #EEF4FA; color: var(--ink); font-size: 14.5px; font-weight: 500; line-height: 1.6;
+      border-radius: 14px; background: var(--primary-soft); color: var(--primary); font-size: 14.5px; font-weight: 500; line-height: 1.6;
     }
     .form-sending.show { display: flex; }
     .form-sending strong { font-weight: 800; }
-    .fs-spinner { width: 18px; height: 18px; flex: 0 0 18px; border-radius: 50%; border: 2.5px solid #C5D3E2; border-top-color: var(--ink); animation: spin 0.8s linear infinite; }
+    .fs-spinner { width: 18px; height: 18px; flex: 0 0 18px; border-radius: 50%; border: 2.5px solid #B9D5E0; border-top-color: var(--primary); animation: spin 0.8s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
     .form-card.is-sent > :not(.pf-sink):not(.form-sent) { display: none !important; }
     .form-card.is-sent .form-sent { display: block; }
@@ -585,8 +692,8 @@
     .form-sent p { margin: 0; font-size: 15.5px; font-weight: 500; line-height: 1.8; color: var(--muted); }
     .form-result .btn[hidden] { display: none !important; }
     .form-result {
-      display: none; margin-top: 18px; padding: 18px 18px 16px; border-radius: 16px;
-      background: #F0F6FB; border: 1px solid #CFDDEB; color: var(--ink);
+      display: none; margin-top: 18px; padding: 18px 18px 16px; border-radius: 18px;
+      background: var(--primary-soft); border: 1px solid #C8DFE8; color: var(--ink);
     }
     .form-result.show { display: block; }
     .form-result > b { display: block; font-size: 16px; font-weight: 800; line-height: 1.5; margin-bottom: 4px; color: var(--ink-strong); }
@@ -597,58 +704,59 @@
       user-select: text; -webkit-user-select: text;
     }
     .form-result .fr-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-    .form-result .fr-actions .btn { min-height: 46px; font-size: 14.5px; padding: 0 18px; }
+    .form-result .fr-actions .btn { min-height: 46px; font-size: 14.5px; padding: 0 20px; }
     .pf-note { margin: 14px 0 0; font-size: 13.5px; line-height: 1.65; color: var(--soft); }
-    .pf-noscript { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: #FFF4E5; border: 1px solid #F3C48B; color: #7A4100; font-size: 14px; }
+    .pf-noscript { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: #FDF4EC; border: 1px solid #E8C39E; color: #7A4100; font-size: 14px; }
     .hp-field { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important; }
     .pf-sink { position: absolute; width: 0; height: 0; border: 0; visibility: hidden; }
 
-    .calm-vignette { margin: 26px auto 0; max-width: 520px; opacity: 0.9; }
+    .calm-vignette { margin: 26px auto 0; max-width: 520px; opacity: 0.92; }
     .calm-vignette svg { display: block; width: 100%; height: auto; }
     @media (min-width: 640px) {
       .pf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 18px; }
       .form-card { padding: 38px 40px 34px; }
       .pf-title { font-size: 28px; }
-      .form-actions .btn { width: auto; min-width: 260px; }
+      .form-actions .btn { width: auto; min-width: 270px; }
     }
 
     /* ── FAQ ──────────────────────────────────────── */
     .faq-list { display: grid; gap: 12px; max-width: 860px; margin: 0 auto; }
-    .faq-item { background: var(--card); border: 1px solid var(--line-soft); border-radius: 18px; box-shadow: 0 8px 22px rgba(34, 54, 79, 0.04); overflow: hidden; }
+    .faq-item { background: var(--card); border: 1px solid var(--line-soft); border-radius: 20px; box-shadow: var(--shadow-sm); overflow: hidden; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
+    .faq-item[data-open="true"] { border-color: #C7DEE8; box-shadow: var(--shadow-md); }
     .faq-q {
       width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px;
       padding: 20px 20px; border: 0; background: transparent; color: var(--ink-strong);
       font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.55; letter-spacing: 0.01em;
       text-align: left; cursor: pointer;
     }
-    .faq-q:hover { color: var(--ink); }
+    .faq-q:hover { color: var(--primary); }
     .chev { position: relative; width: 20px; height: 20px; flex: 0 0 20px; }
-    .chev::before, .chev::after { content: ""; position: absolute; left: 50%; top: 50%; background: var(--ink); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease; }
+    .chev::before, .chev::after { content: ""; position: absolute; left: 50%; top: 50%; background: var(--primary); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease, background 0.25s ease; }
     .chev::before { width: 13px; height: 2px; transform: translate(-50%, -50%); }
     .chev::after { width: 2px; height: 13px; transform: translate(-50%, -50%); }
     .faq-item[data-open="true"] .chev::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
-    .faq-item[data-open="true"] .chev::before { background: var(--accent); }
+    .faq-item[data-open="true"] .chev::before { background: var(--sage); }
     .faq-a { display: none; padding: 0 20px 20px; font-size: 15.5px; font-weight: 500; line-height: 1.82; color: var(--muted); }
     .faq-item[data-open="true"] .faq-a { display: block; }
-    .faq-a a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .faq-a a { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
     @media (min-width: 720px) { .faq-q { padding: 23px 26px; font-size: 17px; } .faq-a { padding: 0 26px 24px; font-size: 16px; } }
 
     /* ── 출장 안내 + 대칭 링크 ──────────────────────── */
-    .area-wrap { max-width: 760px; margin: 0 auto; }
+    .area-wrap { max-width: 780px; margin: 0 auto; }
     .area-card {
-      background: rgba(255, 255, 255, 0.84); border: 1px solid rgba(220, 226, 232, 0.9);
-      border-radius: 24px; padding: 28px 18px 22px; text-align: center;
-      box-shadow: 0 14px 36px rgba(34, 54, 79, 0.07);
+      background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(221, 233, 239, 0.95);
+      border-radius: 26px; padding: 28px 18px 22px; text-align: center;
+      box-shadow: var(--shadow-md);
     }
     .area-title { margin: 0 0 20px; font-size: 21px; font-weight: 800; line-height: 1.45; color: var(--ink-strong); }
     .area-grid { margin: 0; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
     .area-cell { padding: 4px 8px; position: relative; }
     .area-cell + .area-cell::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
-    .area-cell dt { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; color: var(--soft); margin-bottom: 6px; }
+    .area-cell dt { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; color: #3E7265; margin-bottom: 6px; }
     .area-cell dd { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.6; color: var(--ink-strong); word-break: keep-all; }
     .area-links { margin: 26px 0 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; position: relative; }
-    .area-links a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 8px; font-size: 15.5px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink); text-decoration: none; }
-    .area-links a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+    .area-links a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 8px; font-size: 15.5px; font-weight: 700; letter-spacing: 0.01em; color: var(--primary); text-decoration: none; }
+    .area-links a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--oak); }
     .area-links-sep { position: absolute; left: 50%; top: 50%; width: 1px; height: 20px; background: var(--line); transform: translate(-50%, -50%); }
     @media (min-width: 640px) {
       .area-card { padding: 34px 34px 24px; }
@@ -657,14 +765,14 @@
       .area-links a { font-size: 16.5px; min-height: 50px; }
     }
 
-    /* ── 푸터 ──────────────────────────────────────── */
-    footer { background: linear-gradient(180deg, #243B56 0%, #182838 100%); color: #E6EDF5; padding: 38px 0 44px; }
-    .footer-inner { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
-    .footer-brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 800; letter-spacing: 0.01em; color: #fff; }
-    .footer-brand img { width: 34px; height: 34px; background: #fff; border-radius: 10px; padding: 3px; }
-    .footer-line { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.7; color: #CDD8E5; }
-    .footer-meta { margin: 0; font-size: 13px; font-weight: 500; line-height: 1.7; color: #9FB1C5; }
-    .footer-copy { margin: 4px 0 0; font-size: 12.5px; font-weight: 500; line-height: 1.7; color: #8FA2B7; }
+    /* ── 푸터: 밝고 맑은 미스트 밴드 ──────────────────── */
+    footer { background: linear-gradient(180deg, #E8F3F8 0%, #DDEBF2 100%); color: var(--ink); padding: 38px 0 44px; border-top: 1px solid rgba(255, 255, 255, 0.8); }
+    .footer-inner { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 800; letter-spacing: 0.01em; color: var(--ink-strong); }
+    .footer-brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 4px 12px rgba(31, 95, 115, 0.2); }
+    .footer-line { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.7; color: var(--ink); }
+    .footer-meta { margin: 0; font-size: 13px; font-weight: 500; line-height: 1.7; color: var(--muted); }
+    .footer-copy { margin: 4px 0 0; font-size: 12.5px; font-weight: 500; line-height: 1.7; color: var(--muted); }
     @media (min-width: 760px) { footer { padding: 46px 0 50px; } .footer-inner { gap: 10px; } }
 
     /* ── 모바일 하단 고정 상담 바 ──────────────────── */
@@ -672,28 +780,29 @@
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
       display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-      background: rgba(245, 243, 238, 0.95);
-      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-      box-shadow: 0 -10px 30px rgba(34, 54, 79, 0.09);
+      background: rgba(252, 254, 254, 0.9);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+      border-top: 1px solid rgba(221, 233, 239, 0.85);
+      box-shadow: 0 -10px 30px rgba(21, 41, 50, 0.07);
     }
     .sticky-cta a {
       display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
-      border-radius: 13px; font-size: 14.5px; font-weight: 700; letter-spacing: 0.015em;
+      border-radius: 999px; font-size: 14.5px; font-weight: 700; letter-spacing: 0.015em;
       text-decoration: none; white-space: nowrap;
     }
-    .sticky-cta .s-outline { background: #fff; color: var(--ink); border: 1px solid #D1DBE6; }
-    .sticky-cta .s-primary { background: var(--ink); color: #fff; }
+    .sticky-cta .s-outline { background: #fff; color: var(--primary); border: 1px solid #C8DEE8; }
+    .sticky-cta .s-primary { background: linear-gradient(180deg, #26708A 0%, #1F5F73 100%); color: #fff; box-shadow: 0 8px 18px rgba(31, 95, 115, 0.24); }
     @media (min-width: 900px) { .sticky-cta { display: none; } }
 
     /* ── 등장 모션 ─────────────────────────────────── */
-    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--rv-d, 0ms); }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--rv-d, 0ms); }
     .reveal.is-in { opacity: 1; transform: translateY(0); }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
-      .hero-bubble, .il-glow, .fs-spinner { animation: none !important; }
+      .hero::before, .fs-spinner { animation: none !important; }
     }
-  </style>
+</style>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -721,97 +830,23 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">입주청소, 어디부터<br />손대야 할까요?<br /><em>사진 한 장</em>이면 예상 비용부터 알려드려요.</h1>
-          <p class="hero-trust-sub">방문 전 비용 안내 · 강남·서초·송파 · 상담 접수 24시간</p>
+          <p class="hero-eyebrow">강남·서초·송파 · 상담 접수 24시간</p>
+          <h1 id="hero-title">문을 연 순간,<br /><em>햇살처럼 깨끗한</em><br />입주청소</h1>
+          <p class="hero-trust-sub">사진 한 장과 평수만 남겨주시면, 방문 전에 예상 비용부터 안내해 드려요.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary js-photo-cta" href="#photo-form">사진 한 장 남기고 상담 받기</a>
+            <a class="btn btn-primary js-photo-cta" href="#photo-form">사진 한 장 상담</a>
             <a class="btn btn-secondary" href="check/" target="_blank" rel="noopener noreferrer">30초 예상 확인</a>
           </div>
         </div>
 
-        <figure class="hero-art" aria-label="햇살 드는 창가와 분무기, 물통, 창턱에 앉은 고양이를 담은 선 그림">
-          <div class="art-open">
-            <svg viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-              <defs>
-                <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#FFF8EC"/>
-                  <stop offset="1" stop-color="#E3ECF5"/>
-                </linearGradient>
-                <radialGradient id="heroSunGlow" cx="50%" cy="50%" r="50%">
-                  <stop offset="0" stop-color="#FFD08A" stop-opacity=".9"/>
-                  <stop offset=".55" stop-color="#FFE1B4" stop-opacity=".42"/>
-                  <stop offset="1" stop-color="#FFE1B4" stop-opacity="0"/>
-                </radialGradient>
-                <clipPath id="heroArchClip">
-                  <path d="M92 298 V154 A118 118 0 0 1 328 154 V298 Z"/>
-                </clipPath>
-              </defs>
-
-              <!-- 아치 창 -->
-              <path d="M92 298 V154 A118 118 0 0 1 328 154 V298 Z" fill="url(#heroSky)"/>
-              <g clip-path="url(#heroArchClip)">
-                <circle cx="292" cy="106" r="102" fill="url(#heroSunGlow)"/>
-                <circle cx="292" cy="106" r="27" fill="#FFD38C" opacity=".95"/>
-                <path d="M116 124 C124 108 144 108 152 122 C164 114 184 120 184 134 H112 C110 130 113 126 116 124 Z" fill="#FFFFFF" opacity=".72"/>
-                <path d="M192 246 C200 236 214 236 220 246 C228 240 242 244 242 254 H188 C187 250 189 247 192 246 Z" fill="#FFFFFF" opacity=".58"/>
-                <path d="M210 38 V298" stroke="#22364F" stroke-width="2.2" opacity=".28"/>
-                <path d="M92 180 H328" stroke="#22364F" stroke-width="2.2" opacity=".28"/>
-              </g>
-              <path d="M92 298 V154 A118 118 0 0 1 328 154 V298 Z" stroke="#22364F" stroke-width="3" stroke-linejoin="round"/>
-
-              <!-- 반짝임 -->
-              <g fill="#F68E09">
-                <path d="M152 106 C153.6 114 156.6 117 164 118.6 C156.6 120.2 153.6 123.2 152 131.2 C150.4 123.2 147.4 120.2 140 118.6 C147.4 117 150.4 114 152 106 Z"/>
-                <path d="M260 140 C261.1 145.4 263.2 147.5 268.4 148.6 C263.2 149.7 261.1 151.8 260 157.2 C258.9 151.8 256.8 149.7 251.6 148.6 C256.8 147.5 258.9 145.4 260 140 Z" opacity=".78"/>
-                <path d="M174 148 C174.8 151.8 176.5 153.5 180 154.2 C176.5 155 174.8 156.7 174 160.5 C173.2 156.7 171.5 155 168 154.2 C171.5 153.5 173.2 151.8 174 148 Z" opacity=".55"/>
-              </g>
-
-              <!-- 창턱 -->
-              <rect x="72" y="294" width="276" height="9" rx="4.5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6"/>
-              <ellipse cx="210" cy="318" rx="152" ry="9" fill="#22364F" opacity=".08"/>
-
-              <!-- 창턱에 앉은 고양이 실루엣 -->
-              <g transform="translate(206 260.04) scale(0.92)" fill="#22364F">
-                <path d="M7.6 38 C5.8 38 4.5 36.6 4.5 34.4 C4.5 31.8 3.9 29.4 4.3 27.2 C4.6 25.2 5.3 24.4 5.3 22.6 C5.3 20.8 3.4 19.8 2.6 17.2 C2.0 16.0 1.7 14.0 1.9 12.4 C2.0 11.4 2.1 10.4 2.3 9.5 C2.4 7.6 2.8 5.2 3.6 3.4 C4.0 2.2 4.6 1.7 5.4 1.9 C6.0 2.1 6.5 2.6 7.0 3.4 C7.8 4.5 8.6 5.5 9.5 6.3 C10.4 6.6 11.4 6.7 12.2 6.3 C13.1 5.5 13.8 4.4 14.3 3.2 C14.7 2.1 15.3 1.5 16.1 1.7 C16.8 1.9 17.3 2.5 17.6 3.4 C18.2 5.0 18.5 6.7 18.6 8.6 C18.9 10.0 19.4 11.4 19.4 12.8 C19.5 15.6 18.4 18.2 17.9 20.8 C17.9 22.4 21.2 22.0 24.4 23.4 C27.8 24.9 31.6 26.6 32.6 30.6 C33.4 33.8 32.8 37.5 29.2 38.0 L18.8 38 C17.8 38.0 17.2 36.7 16.2 36.7 C15.2 36.7 14.6 38.0 13.0 38.0 L7.6 38 Z"/>
-                <path d="M30.6 36.4 C33.8 37.2 36.2 35.4 36.0 32.4 C35.8 29.6 34.6 27.4 33.0 26.2" fill="none" stroke="#22364F" stroke-width="3.2" stroke-linecap="round"/>
-              </g>
-
-              <!-- 분무기 -->
-              <g transform="translate(72 196)">
-                <rect x="8" y="26" width="54" height="80" rx="13" fill="#FFFFFF" stroke="#22364F" stroke-width="3"/>
-                <rect x="26" y="8" width="18" height="20" rx="3" fill="#FFFFFF" stroke="#22364F" stroke-width="3"/>
-                <path d="M44 11 H64 L70 20 H48 Z" fill="#FFFFFF" stroke="#22364F" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M46 22 L57 29" stroke="#F68E09" stroke-width="3.4" stroke-linecap="round"/>
-                <path d="M19 88 C26 82 34 92 41 87 C46 83 49 86 49 90 V96 H19 Z" fill="#F68E09" opacity=".88"/>
-                <circle cx="27" cy="65" r="4.2" fill="#FFFFFF" stroke="#22364F" stroke-width="2"/>
-                <circle cx="40" cy="57" r="2.8" fill="#FFFFFF" stroke="#22364F" stroke-width="2"/>
-                <circle cx="76" cy="18" r="3" fill="#F68E09"/>
-                <circle cx="85" cy="25" r="2.2" fill="#F68E09" opacity=".8"/>
-                <circle cx="78" cy="31" r="1.8" fill="#22364F" opacity=".35"/>
-              </g>
-
-              <!-- 접어 둔 걸레 -->
-              <rect x="144" y="293" width="56" height="10" rx="5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6"/>
-              <path d="M153 298 H188" stroke="#22364F" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-              <rect x="184" y="291" width="14" height="6" rx="3" fill="#F68E09" opacity=".9"/>
-
-              <!-- 물통과 비눗방울 -->
-              <g transform="translate(252 214)">
-                <path d="M12 26 C12 0 84 0 84 26" stroke="#22364F" stroke-width="3" stroke-linecap="round"/>
-                <path d="M6 24 H90 L80 84 H16 Z" fill="#FFFFFF" stroke="#22364F" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M15 60 C25 54 35 66 45 60 C55 54 65 66 75 60 C78 58 80 59 82 60 V79 C82 81.2 80.2 83 78 83 H18 C15.8 83 14 81.2 14 79 V60 Z" fill="#E7EEF5"/>
-                <path d="M15 60 C25 54 35 66 45 60 C55 54 65 66 75 60 C78 58 80 59 82 60" stroke="#F68E09" stroke-width="2.8" stroke-linecap="round"/>
-                <circle class="hero-bubble" cx="34" cy="8" r="6.5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.4"/>
-                <circle class="hero-bubble" cx="54" cy="-4" r="4" fill="#FFFFFF" stroke="#F68E09" stroke-width="2.2"/>
-                <circle cx="70" cy="8" r="2.8" fill="#F68E09" opacity=".8"/>
-                <circle cx="28" cy="34" r="3" fill="#FFFFFF" stroke="#22364F" stroke-width="1.8" opacity=".8"/>
-              </g>
-            </svg>
+        <figure class="hero-art">
+          <div class="hero-photo">
+            <picture>
+              <source srcset="assets/hero-sunlit-living.webp" type="image/webp" />
+              <img src="assets/hero-sunlit-living.jpg" alt="하얀 린넨 커튼 사이로 아침 햇살이 드는 깨끗한 빈 거실 — 새집 분위기 이미지" width="1200" height="675" fetchpriority="high" decoding="async" />
+            </picture>
           </div>
-          <figcaption class="art-plate">
-            <b>사진 한 장</b>
-            <span>청소할 곳을 찍어 보내면, 평수와 상태를 확인해 안내해요</span>
-          </figcaption>
+          <figcaption class="hero-photo-cap">햇살 드는 새집의 분위기 이미지</figcaption>
         </figure>
       </div>
     </section>
@@ -829,6 +864,7 @@
     <section id="services" aria-labelledby="services-title">
       <div class="wrap">
         <div class="sec-head">
+          <span class="sec-kicker">서비스 안내</span>
           <h2 id="services-title">어떤 청소가 필요한지, 먼저 함께 정리해요</h2>
           <p>입주 전 공사 먼지부터 살고 있는 집의 묵은 때까지, 평수와 상태에 맞춰 작업 범위를 안내해 드려요.</p>
         </div>
@@ -837,12 +873,12 @@
         <div class="photo-pending">
           <div class="photo-pending-art" aria-hidden="true">
             <svg viewBox="0 0 150 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-              <rect x="18" y="22" width="114" height="78" rx="12" fill="#F4F7FA" stroke="#22364F" stroke-width="2.6"/>
-              <path d="M52 34 L58 26 H76 L82 34" stroke="#22364F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="75" cy="62" r="18" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6"/>
-              <circle cx="75" cy="62" r="6" fill="#F68E09"/>
-              <path d="M28 42 H40 M28 52 H36" stroke="#C9D5E1" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M116 42 C117 46 118.6 47.6 122.6 48.6 C118.6 49.6 117 51.2 116 55.2 C115 51.2 113.4 49.6 109.4 48.6 C113.4 47.6 115 46 116 42 Z" fill="#F68E09"/>
+              <rect x="18" y="22" width="114" height="78" rx="12" fill="#F2F8FB" stroke="#1F5F73" stroke-width="2.6"/>
+              <path d="M52 34 L58 26 H76 L82 34" stroke="#1F5F73" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="75" cy="62" r="18" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.6"/>
+              <circle cx="75" cy="62" r="6" fill="#4F8275"/>
+              <path d="M28 42 H40 M28 52 H36" stroke="#C9DDE6" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M116 42 C117 46 118.6 47.6 122.6 48.6 C118.6 49.6 117 51.2 116 55.2 C115 51.2 113.4 49.6 109.4 48.6 C113.4 47.6 115 46 116 42 Z" fill="#4F8275"/>
             </svg>
           </div>
           <div>
@@ -858,10 +894,10 @@
           <article class="scope-card">
             <span class="scope-ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M11 31 L32 13 L53 31" stroke="#22364F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M17 29 V51 H47 V29" fill="#FFFFFF" stroke="#22364F" stroke-width="2.8" stroke-linejoin="round"/>
-                <path d="M25 51 V39 H39 V51" fill="#E7EEF5" stroke="#22364F" stroke-width="2.6" stroke-linejoin="round"/>
-                <path d="M45 13 C45.8 17 47.4 18.6 51.4 19.4 C47.4 20.2 45.8 21.8 45 25.8 C44.2 21.8 42.6 20.2 38.6 19.4 C42.6 18.6 44.2 17 45 13 Z" fill="#F68E09"/>
+                <path d="M11 31 L32 13 L53 31" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17 29 V51 H47 V29" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.8" stroke-linejoin="round"/>
+                <path d="M25 51 V39 H39 V51" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.6" stroke-linejoin="round"/>
+                <path d="M45 13 C45.8 17 47.4 18.6 51.4 19.4 C47.4 20.2 45.8 21.8 45 25.8 C44.2 21.8 42.6 20.2 38.6 19.4 C42.6 18.6 44.2 17 45 13 Z" fill="#4F8275"/>
               </svg>
             </span>
             <h3>입주·이사 청소</h3>
@@ -876,12 +912,12 @@
           <article class="scope-card">
             <span class="scope-ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M14 37 V31 C14 27.8 16.6 25.5 20 25.5 H44 C47.4 25.5 50 27.8 50 31 V37" fill="#FFFFFF" stroke="#22364F" stroke-width="2.8" stroke-linejoin="round"/>
-                <rect x="10" y="36" width="44" height="16" rx="5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.8"/>
-                <path d="M20 52 V55 M44 52 V55" stroke="#22364F" stroke-width="2.8" stroke-linecap="round"/>
-                <path d="M21 32 H43" stroke="#22364F" stroke-width="2.6" stroke-linecap="round" opacity=".45"/>
-                <circle cx="51" cy="18" r="2.5" fill="#F68E09"/>
-                <circle cx="45" cy="13" r="1.6" fill="#F68E09" opacity=".8"/>
+                <path d="M14 37 V31 C14 27.8 16.6 25.5 20 25.5 H44 C47.4 25.5 50 27.8 50 31 V37" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.8" stroke-linejoin="round"/>
+                <rect x="10" y="36" width="44" height="16" rx="5" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.8"/>
+                <path d="M20 52 V55 M44 52 V55" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M21 32 H43" stroke="#1F5F73" stroke-width="2.6" stroke-linecap="round" opacity=".45"/>
+                <circle cx="51" cy="18" r="2.5" fill="#4F8275"/>
+                <circle cx="45" cy="13" r="1.6" fill="#4F8275" opacity=".8"/>
               </svg>
             </span>
             <h3>거주 청소</h3>
@@ -896,11 +932,11 @@
           <article class="scope-card">
             <span class="scope-ico" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="20" y="10" width="24" height="44" rx="5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.8"/>
-                <rect x="26" y="18" width="12" height="10" rx="2" fill="#E7EEF5" stroke="#22364F" stroke-width="2.4"/>
-                <circle cx="38" cy="38" r="1.8" fill="#22364F"/>
-                <path d="M15 54 H49" stroke="#22364F" stroke-width="2.8" stroke-linecap="round" opacity=".45"/>
-                <path d="M46 8 C46.7 11.4 48 12.7 51.4 13.4 C48 14.1 46.7 15.4 46 18.8 C45.3 15.4 44 14.1 40.6 13.4 C44 12.7 45.3 11.4 46 8 Z" fill="#F68E09"/>
+                <rect x="20" y="10" width="24" height="44" rx="5" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.8"/>
+                <rect x="26" y="18" width="12" height="10" rx="2" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.4"/>
+                <circle cx="38" cy="38" r="1.8" fill="#1F5F73"/>
+                <path d="M15 54 H49" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round" opacity=".45"/>
+                <path d="M46 8 C46.7 11.4 48 12.7 51.4 13.4 C48 14.1 46.7 15.4 46 18.8 C45.3 15.4 44 14.1 40.6 13.4 C44 12.7 45.3 11.4 46 8 Z" fill="#4F8275"/>
               </svg>
             </span>
             <h3>원룸·오피스텔</h3>
@@ -917,8 +953,8 @@
         <div class="billing" role="note" aria-label="요금 안내 방식">
           <div class="billing-title">
             <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-              <circle cx="16" cy="16" r="13" fill="#FFF1DE" stroke="#22364F" stroke-width="2.2"/>
-              <path d="M10.5 16.4 L14.2 20 L21.8 12.2" stroke="#22364F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="13" fill="#EAF4F1" stroke="#1F5F73" stroke-width="2.2"/>
+              <path d="M10.5 16.4 L14.2 20 L21.8 12.2" stroke="#1F5F73" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h3>요금은 이렇게 안내해요</h3>
           </div>
@@ -935,6 +971,7 @@
     <section id="symptoms" aria-labelledby="symptoms-title">
       <div class="wrap">
         <div class="sec-head">
+          <span class="sec-kicker">상황별 안내</span>
           <h2 id="symptoms-title">지금 어떤 상황이신가요?</h2>
           <p>가까운 상황을 누르면 상담 칸에 그대로 적혀요. 사진과 함께 보내주시면 확인이 더 빨라요.</p>
         </div>
@@ -943,14 +980,14 @@
           <a class="sx-card" href="#photo-form" data-symptom="신축 입주라 공사 먼지가 많아요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M27 58 L60 30 L93 58" stroke="#22364F" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M35 54 V94 H85 V54" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7" stroke-linejoin="round"/>
-                <rect x="50" y="68" width="20" height="26" rx="4" fill="#E7EEF5" stroke="#22364F" stroke-width="2.5"/>
-                <path d="M42 44 C42 38 47 35 51 38 C53 32 62 32 64 38 C69 36 74 40 72 45 H42 Z" fill="#FFE3BC" stroke="#F68E09" stroke-width="2.4" stroke-linejoin="round"/>
-                <circle cx="30" cy="37" r="2.6" fill="#F68E09"/>
-                <circle cx="88" cy="41" r="2.2" fill="#F68E09" opacity=".8"/>
-                <circle cx="82" cy="30" r="1.8" fill="#22364F" opacity=".4"/>
-                <circle cx="76" cy="48" r="1.5" fill="#F68E09" opacity=".7"/>
+                <path d="M27 58 L60 30 L93 58" stroke="#1F5F73" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M35 54 V94 H85 V54" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7" stroke-linejoin="round"/>
+                <rect x="50" y="68" width="20" height="26" rx="4" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.5"/>
+                <path d="M42 44 C42 38 47 35 51 38 C53 32 62 32 64 38 C69 36 74 40 72 45 H42 Z" fill="#F5E5C6" stroke="#4F8275" stroke-width="2.4" stroke-linejoin="round"/>
+                <circle cx="30" cy="37" r="2.6" fill="#4F8275"/>
+                <circle cx="88" cy="41" r="2.2" fill="#4F8275" opacity=".8"/>
+                <circle cx="82" cy="30" r="1.8" fill="#1F5F73" opacity=".4"/>
+                <circle cx="76" cy="48" r="1.5" fill="#4F8275" opacity=".7"/>
               </svg>
             </span>
             <span class="sx-title">신축 입주, 공사 먼지가 많아요</span>
@@ -960,13 +997,13 @@
           <a class="sx-card" href="#photo-form" data-symptom="이사 가기 전 빈집이에요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M34 58 L24 40 H58 V58" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6" stroke-linejoin="round"/>
-                <path d="M86 58 L96 40 H62 V58" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6" stroke-linejoin="round"/>
-                <rect x="34" y="57" width="52" height="42" rx="5" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <rect x="54" y="57" width="12" height="13" rx="2" fill="#FFE3BC" stroke="#22364F" stroke-width="2.3"/>
-                <path d="M42 74 H50 M70 74 H78" stroke="#22364F" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
-                <path d="M97 22 C97.8 26 99.4 27.6 103.4 28.4 C99.4 29.2 97.8 30.8 97 34.8 C96.2 30.8 94.6 29.2 90.6 28.4 C94.6 27.6 96.2 26 97 22 Z" fill="#F68E09"/>
-                <circle cx="26" cy="26" r="2.4" fill="#F68E09" opacity=".8"/>
+                <path d="M34 58 L24 40 H58 V58" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.6" stroke-linejoin="round"/>
+                <path d="M86 58 L96 40 H62 V58" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.6" stroke-linejoin="round"/>
+                <rect x="34" y="57" width="52" height="42" rx="5" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <rect x="54" y="57" width="12" height="13" rx="2" fill="#F5E5C6" stroke="#1F5F73" stroke-width="2.3"/>
+                <path d="M42 74 H50 M70 74 H78" stroke="#1F5F73" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+                <path d="M97 22 C97.8 26 99.4 27.6 103.4 28.4 C99.4 29.2 97.8 30.8 97 34.8 C96.2 30.8 94.6 29.2 90.6 28.4 C94.6 27.6 96.2 26 97 22 Z" fill="#4F8275"/>
+                <circle cx="26" cy="26" r="2.4" fill="#4F8275" opacity=".8"/>
               </svg>
             </span>
             <span class="sx-title">이사 가기 전 빈집이에요</span>
@@ -976,13 +1013,13 @@
           <a class="sx-card" href="#photo-form" data-symptom="살고 있는데 묵은 때가 쌓였어요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M26 70 V57 C26 50 31 46 37 46 H83 C89 46 94 50 94 57 V70" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7" stroke-linejoin="round"/>
-                <rect x="19" y="65" width="82" height="27" rx="8" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <rect x="34" y="58" width="52" height="11" rx="4" fill="#E7EEF5" stroke="#22364F" stroke-width="2.4"/>
-                <path d="M32 92 V99 M88 92 V99" stroke="#22364F" stroke-width="2.8" stroke-linecap="round"/>
-                <path d="M96 26 C96.8 30 98.4 31.6 102.4 32.4 C98.4 33.2 96.8 34.8 96 38.8 C95.2 34.8 93.6 33.2 89.6 32.4 C93.6 31.6 95.2 30 96 26 Z" fill="#F68E09"/>
-                <circle cx="28" cy="34" r="2.4" fill="#F68E09" opacity=".75"/>
-                <circle cx="21" cy="42" r="1.6" fill="#22364F" opacity=".35"/>
+                <path d="M26 70 V57 C26 50 31 46 37 46 H83 C89 46 94 50 94 57 V70" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7" stroke-linejoin="round"/>
+                <rect x="19" y="65" width="82" height="27" rx="8" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <rect x="34" y="58" width="52" height="11" rx="4" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.4"/>
+                <path d="M32 92 V99 M88 92 V99" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M96 26 C96.8 30 98.4 31.6 102.4 32.4 C98.4 33.2 96.8 34.8 96 38.8 C95.2 34.8 93.6 33.2 89.6 32.4 C93.6 31.6 95.2 30 96 26 Z" fill="#4F8275"/>
+                <circle cx="28" cy="34" r="2.4" fill="#4F8275" opacity=".75"/>
+                <circle cx="21" cy="42" r="1.6" fill="#1F5F73" opacity=".35"/>
               </svg>
             </span>
             <span class="sx-title">살고 있는데 묵은 때가 쌓였어요</span>
@@ -992,15 +1029,15 @@
           <a class="sx-card" href="#photo-form" data-symptom="욕실·베란다에 곰팡이가 있어요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="28" y="27" width="64" height="66" rx="8" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <path d="M60 27 V93 M28 60 H92" stroke="#C9D5E1" stroke-width="2.4"/>
-                <circle cx="37" cy="82" r="4" fill="#22364F" opacity=".55"/>
-                <circle cx="45" cy="86" r="2.6" fill="#22364F" opacity=".45"/>
-                <circle cx="42" cy="76" r="2" fill="#22364F" opacity=".4"/>
-                <circle cx="82" cy="37" r="3.4" fill="#22364F" opacity=".5"/>
-                <circle cx="76" cy="42" r="2" fill="#22364F" opacity=".4"/>
-                <path d="M96 68 C99 72 99 77 96 80 C93 77 93 72 96 68 Z" fill="#F68E09"/>
-                <path d="M98 22 L94 30 L99 30 L95 37" stroke="#F68E09" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="28" y="27" width="64" height="66" rx="8" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <path d="M60 27 V93 M28 60 H92" stroke="#C9DDE6" stroke-width="2.4"/>
+                <circle cx="37" cy="82" r="4" fill="#1F5F73" opacity=".55"/>
+                <circle cx="45" cy="86" r="2.6" fill="#1F5F73" opacity=".45"/>
+                <circle cx="42" cy="76" r="2" fill="#1F5F73" opacity=".4"/>
+                <circle cx="82" cy="37" r="3.4" fill="#1F5F73" opacity=".5"/>
+                <circle cx="76" cy="42" r="2" fill="#1F5F73" opacity=".4"/>
+                <path d="M96 68 C99 72 99 77 96 80 C93 77 93 72 96 68 Z" fill="#4F8275"/>
+                <path d="M98 22 L94 30 L99 30 L95 37" stroke="#4F8275" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </span>
             <span class="sx-title">욕실·베란다에 곰팡이가 있어요</span>
@@ -1010,11 +1047,11 @@
           <a class="sx-card" href="#photo-form" data-symptom="주방 후드에 기름때가 심해요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="50" y="22" width="20" height="16" rx="3" fill="#E7EEF5" stroke="#22364F" stroke-width="2.6"/>
-                <path d="M31 38 H89 L80 58 H40 Z" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7" stroke-linejoin="round"/>
-                <path d="M38 68 C40 74 40 80 38 86 M52 68 C54 76 54 84 52 92 M66 68 C68 74 68 80 66 86 M80 68 C82 74 82 80 80 86" stroke="#F68E09" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
-                <circle cx="46" cy="96" r="3" fill="#F68E09" opacity=".55"/>
-                <circle cx="72" cy="96" r="2.2" fill="#F68E09" opacity=".5"/>
+                <rect x="50" y="22" width="20" height="16" rx="3" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.6"/>
+                <path d="M31 38 H89 L80 58 H40 Z" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7" stroke-linejoin="round"/>
+                <path d="M38 68 C40 74 40 80 38 86 M52 68 C54 76 54 84 52 92 M66 68 C68 74 68 80 66 86 M80 68 C82 74 82 80 80 86" stroke="#4F8275" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+                <circle cx="46" cy="96" r="3" fill="#4F8275" opacity=".55"/>
+                <circle cx="72" cy="96" r="2.2" fill="#4F8275" opacity=".5"/>
               </svg>
             </span>
             <span class="sx-title">주방 후드에 기름때가 심해요</span>
@@ -1024,12 +1061,12 @@
           <a class="sx-card" href="#photo-form" data-symptom="원룸·오피스텔이라 작아요">
             <span class="sx-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="38" y="23" width="44" height="72" rx="7" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <rect x="48" y="35" width="24" height="17" rx="3" fill="#E7EEF5" stroke="#22364F" stroke-width="2.4"/>
-                <circle cx="70" cy="72" r="2.8" fill="#22364F"/>
-                <path d="M30 97 H90" stroke="#22364F" stroke-width="2.6" stroke-linecap="round" opacity=".4"/>
-                <path d="M93 25 C93.8 29 95.4 30.6 99.4 31.4 C95.4 32.2 93.8 33.8 93 37.8 C92.2 33.8 90.6 32.2 86.6 31.4 C90.6 30.6 92.2 29 93 25 Z" fill="#F68E09"/>
-                <circle cx="26" cy="36" r="2.3" fill="#F68E09" opacity=".75"/>
+                <rect x="38" y="23" width="44" height="72" rx="7" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <rect x="48" y="35" width="24" height="17" rx="3" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.4"/>
+                <circle cx="70" cy="72" r="2.8" fill="#1F5F73"/>
+                <path d="M30 97 H90" stroke="#1F5F73" stroke-width="2.6" stroke-linecap="round" opacity=".4"/>
+                <path d="M93 25 C93.8 29 95.4 30.6 99.4 31.4 C95.4 32.2 93.8 33.8 93 37.8 C92.2 33.8 90.6 32.2 86.6 31.4 C90.6 30.6 92.2 29 93 25 Z" fill="#4F8275"/>
+                <circle cx="26" cy="36" r="2.3" fill="#4F8275" opacity=".75"/>
               </svg>
             </span>
             <span class="sx-title">원룸·오피스텔이라 작아요</span>
@@ -1040,9 +1077,9 @@
         <a class="check-link" href="check/" target="_blank" rel="noopener noreferrer">
           <span class="check-ico" aria-hidden="true">
             <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-              <circle cx="21" cy="21" r="15" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6"/>
-              <path d="M32 32 L41 41" stroke="#22364F" stroke-width="2.8" stroke-linecap="round"/>
-              <path d="M14 22 L19 27 L29 16" stroke="#F68E09" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="21" cy="21" r="15" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.6"/>
+              <path d="M32 32 L41 41" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round"/>
+              <path d="M14 22 L19 27 L29 16" stroke="#4F8275" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
           <span class="check-txt"><b>평수와 상태만 고르면</b> 30초 만에 예상 인원과 소요 시간을 확인할 수 있어요</span>
@@ -1057,6 +1094,7 @@
     <section id="process" aria-labelledby="process-title">
       <div class="wrap">
         <div class="sec-head">
+          <span class="sec-kicker">이용 순서</span>
           <h2 id="process-title">사진 한 장에서 시작해, 네 단계로 진행해요</h2>
           <p>방문 전에 비용을 먼저 안내드리고, 괜찮으실 때만 일정을 잡아요.</p>
         </div>
@@ -1066,12 +1104,12 @@
             <span class="step-no">01</span>
             <span class="step-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="38" y="24" width="44" height="72" rx="10" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <rect x="45" y="34" width="30" height="42" rx="4" fill="#E7EEF5" stroke="#22364F" stroke-width="2.4"/>
-                <circle cx="60" cy="55" r="9" fill="#FFFFFF" stroke="#22364F" stroke-width="2.6"/>
-                <circle cx="60" cy="55" r="3" fill="#F68E09"/>
-                <circle cx="60" cy="86" r="3.4" fill="#22364F"/>
-                <path d="M91 42 L95 34 M98 52 L108 48" stroke="#F68E09" stroke-width="2.6" stroke-linecap="round"/>
+                <rect x="38" y="24" width="44" height="72" rx="10" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <rect x="45" y="34" width="30" height="42" rx="4" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.4"/>
+                <circle cx="60" cy="55" r="9" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.6"/>
+                <circle cx="60" cy="55" r="3" fill="#4F8275"/>
+                <circle cx="60" cy="86" r="3.4" fill="#1F5F73"/>
+                <path d="M91 42 L95 34 M98 52 L108 48" stroke="#4F8275" stroke-width="2.6" stroke-linecap="round"/>
               </svg>
             </span>
             <b class="step-title">사진 한 장 남기기</b>
@@ -1082,11 +1120,11 @@
             <span class="step-no">02</span>
             <span class="step-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="24" y="26" width="66" height="48" rx="12" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <path d="M36 74 L29 89 L50 75 Z" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7" stroke-linejoin="round"/>
-                <circle cx="57" cy="50" r="13" fill="#E7EEF5" stroke="#22364F" stroke-width="2.5"/>
-                <path d="M51 50 L55 54 L64 45" stroke="#F68E09" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M94 42 H104 M94 51 H104 M94 60 H101" stroke="#22364F" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+                <rect x="24" y="26" width="66" height="48" rx="12" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <path d="M36 74 L29 89 L50 75 Z" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7" stroke-linejoin="round"/>
+                <circle cx="57" cy="50" r="13" fill="#E1EFF5" stroke="#1F5F73" stroke-width="2.5"/>
+                <path d="M51 50 L55 54 L64 45" stroke="#4F8275" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M94 42 H104 M94 51 H104 M94 60 H101" stroke="#1F5F73" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
               </svg>
             </span>
             <b class="step-title">평수·상태 확인, 비용 안내</b>
@@ -1097,11 +1135,11 @@
             <span class="step-no">03</span>
             <span class="step-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <rect x="30" y="28" width="60" height="62" rx="10" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <path d="M30 46 H90" stroke="#22364F" stroke-width="2.5"/>
-                <path d="M45 20 V34 M75 20 V34" stroke="#22364F" stroke-width="2.8" stroke-linecap="round"/>
-                <rect x="43" y="56" width="20" height="6" rx="3" fill="#E7EEF5"/>
-                <path d="M56 70 L61 75 L72 64" stroke="#F68E09" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="30" y="28" width="60" height="62" rx="10" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <path d="M30 46 H90" stroke="#1F5F73" stroke-width="2.5"/>
+                <path d="M45 20 V34 M75 20 V34" stroke="#1F5F73" stroke-width="2.8" stroke-linecap="round"/>
+                <rect x="43" y="56" width="20" height="6" rx="3" fill="#E1EFF5"/>
+                <path d="M56 70 L61 75 L72 64" stroke="#4F8275" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </span>
             <b class="step-title">날짜 확정, 방문</b>
@@ -1112,11 +1150,11 @@
             <span class="step-no">04</span>
             <span class="step-art" aria-hidden="true">
               <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                <path d="M25 60 L60 30 L95 60" stroke="#22364F" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M35 56 V94 H85 V56" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7" stroke-linejoin="round"/>
-                <rect x="46" y="66" width="28" height="18" rx="3" fill="#FFE3BC" stroke="#22364F" stroke-width="2.4"/>
-                <circle cx="84" cy="80" r="14" fill="#FFFFFF" stroke="#22364F" stroke-width="2.7"/>
-                <path d="M78 80 L82.5 85 L91 75" stroke="#F68E09" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M25 60 L60 30 L95 60" stroke="#1F5F73" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M35 56 V94 H85 V56" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7" stroke-linejoin="round"/>
+                <rect x="46" y="66" width="28" height="18" rx="3" fill="#F5E5C6" stroke="#1F5F73" stroke-width="2.4"/>
+                <circle cx="84" cy="80" r="14" fill="#FFFFFF" stroke="#1F5F73" stroke-width="2.7"/>
+                <path d="M78 80 L82.5 85 L91 75" stroke="#4F8275" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </span>
             <b class="step-title">다 된 뒤 확인하고 결제</b>
@@ -1130,6 +1168,7 @@
     <section id="tips" aria-labelledby="tips-title">
       <div class="wrap">
         <div class="sec-head">
+          <span class="sec-kicker">견적 확인</span>
           <h2 id="tips-title">견적을 받기 전에, 이 네 줄만 확인하세요</h2>
           <p>같은 평수라도 포함 범위와 추가 비용에 따라 견적이 달라져요. 아래 네 줄을 그대로 물어보시면 비교하기 쉬워요.</p>
         </div>
@@ -1175,51 +1214,15 @@
     </section>
 
     <!-- 인터루드 (여백) -->
-    <div class="interlude" aria-hidden="true">
-      <div class="interlude-inner">
-        <svg class="interlude-art" viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-          <defs>
-            <radialGradient id="ilSunGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0" stop-color="#FFD38C" stop-opacity=".62"/>
-              <stop offset=".55" stop-color="#FFD38C" stop-opacity=".2"/>
-              <stop offset="1" stop-color="#FFD38C" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="ilFloor" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#5C7188" stop-opacity="0"/>
-              <stop offset=".18" stop-color="#5C7188" stop-opacity=".45"/>
-              <stop offset=".82" stop-color="#5C7188" stop-opacity=".45"/>
-              <stop offset="1" stop-color="#5C7188" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="ilBeam" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#F68E09" stop-opacity=".34"/>
-              <stop offset="1" stop-color="#F68E09" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <circle class="il-glow" cx="180" cy="52" r="58" fill="url(#ilSunGlow)"/>
-          <g stroke="#5C7188" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M128 134 V76 A52 52 0 0 1 232 76 V134" opacity=".65"/>
-            <path d="M180 24 V134" opacity=".45"/>
-            <path d="M128 92 H232" opacity=".45"/>
-            <circle cx="200" cy="62" r="15" fill="#FFE3BC" stroke="#F68E09" opacity=".9"/>
-          </g>
-          <path d="M156 100 L132 132 H228 L204 100 Z" fill="url(#ilBeam)" opacity=".55"/>
-          <path d="M34 134 H326" stroke="url(#ilFloor)" stroke-width="2.2" stroke-linecap="round"/>
-          <g transform="translate(103 99.9) scale(-0.66 0.66)" fill="none" stroke="#5C7188" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" opacity=".82">
-            <path d="M7.6 38 C5.8 38 4.5 36.6 4.5 34.4 C4.5 31.8 3.9 29.4 4.3 27.2 C4.6 25.2 5.3 24.4 5.3 22.6 C5.3 20.8 3.4 19.8 2.6 17.2 C2.0 16.0 1.7 14.0 1.9 12.4 C2.0 11.4 2.1 10.4 2.3 9.5 C2.4 7.6 2.8 5.2 3.6 3.4 C4.0 2.2 4.6 1.7 5.4 1.9 C6.0 2.1 6.5 2.6 7.0 3.4 C7.8 4.5 8.6 5.5 9.5 6.3 C10.4 6.6 11.4 6.7 12.2 6.3 C13.1 5.5 13.8 4.4 14.3 3.2 C14.7 2.1 15.3 1.5 16.1 1.7 C16.8 1.9 17.3 2.5 17.6 3.4 C18.2 5.0 18.5 6.7 18.6 8.6 C18.9 10.0 19.4 11.4 19.4 12.8 C19.5 15.6 18.4 18.2 17.9 20.8 C17.9 22.4 21.2 22.0 24.4 23.4 C27.8 24.9 31.6 26.6 32.6 30.6 C33.4 33.8 32.8 37.5 29.2 38.0 L18.8 38 C17.8 38.0 17.2 36.7 16.2 36.7 C15.2 36.7 14.6 38.0 13.0 38.0 L7.6 38 Z"/>
-          </g>
-          <g stroke="#5C7188" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
-            <path d="M258 112 H286"/>
-            <path d="M260 112 H284 L280.5 134 H263.5 Z" fill="#FFFFFF" fill-opacity=".88"/>
-            <path d="M272 112 C272 104 272 96 272 88"/>
-            <path d="M272 104 C266 104 260 100 257 94 C264 94 269 98 272 104 Z" fill="#FFFFFF" fill-opacity=".88"/>
-            <path d="M272 98 C278 98 283 94 286 88 C279 88 274 92 272 98 Z" fill="#FFFFFF" fill-opacity=".88"/>
-            <path d="M272 90 C270 84 272 77 276 73 C279 79 277 86 272 90 Z" fill="#FFFFFF" fill-opacity=".88"/>
-          </g>
-          <circle cx="240" cy="52" r="5" fill="none" stroke="#F68E09" stroke-width="2" opacity=".8"/>
-          <circle cx="254" cy="40" r="2.6" fill="#F68E09" opacity=".65"/>
-          <circle cx="113" cy="48" r="3.6" fill="none" stroke="#F68E09" stroke-width="1.8" opacity=".65"/>
-        </svg>
-        <p class="interlude-cap">창가에 드는 빛처럼, 새집의 첫날이 가볍게 느껴지도록.</p>
+    <div class="interlude">
+      <div class="interlude-band">
+        <figure class="interlude-frame">
+          <picture>
+            <source srcset="assets/interlude-window-light.webp" type="image/webp" />
+            <img src="assets/interlude-window-light.jpg" alt="하얀 린넨 커튼과 창가로 드는 아침 햇살 — 분위기 이미지" width="1493" height="640" loading="lazy" decoding="async" />
+          </picture>
+          <figcaption class="interlude-cap"><b>분위기 이미지</b>창가에 드는 빛처럼, 새집의 첫날이 가볍게 느껴지도록.</figcaption>
+        </figure>
       </div>
     </div>
 
@@ -1342,19 +1345,19 @@
           <svg viewBox="60 0 480 76" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
             <defs>
               <radialGradient id="calmSun" cx="50%" cy="50%" r="50%">
-                <stop offset="0" stop-color="#FFD38C" stop-opacity=".55"/>
-                <stop offset="1" stop-color="#FFD38C" stop-opacity="0"/>
+                <stop offset="0" stop-color="#F0D6A6" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#F0D6A6" stop-opacity="0"/>
               </radialGradient>
               <linearGradient id="calmGround" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#5C7188" stop-opacity="0"/>
-                <stop offset=".16" stop-color="#5C7188" stop-opacity=".45"/>
-                <stop offset=".84" stop-color="#5C7188" stop-opacity=".45"/>
-                <stop offset="1" stop-color="#5C7188" stop-opacity="0"/>
+                <stop offset="0" stop-color="#5A8494" stop-opacity="0"/>
+                <stop offset=".16" stop-color="#5A8494" stop-opacity=".45"/>
+                <stop offset=".84" stop-color="#5A8494" stop-opacity=".45"/>
+                <stop offset="1" stop-color="#5A8494" stop-opacity="0"/>
               </linearGradient>
             </defs>
             <circle cx="300" cy="24" r="38" fill="url(#calmSun)"/>
             <path d="M78 68 H562" stroke="url(#calmGround)" stroke-width="2.2" stroke-linecap="round"/>
-            <g opacity=".85" stroke="#5C7188" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g opacity=".85" stroke="#5A8494" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
               <path d="M282 66 V40 A18 18 0 0 1 318 40 V66"/>
               <path d="M300 22 V66 M282 48 H318" opacity=".55"/>
               <path d="M338 66 V52 H350 V66"/>
@@ -1362,10 +1365,10 @@
               <path d="M344 46 C338 46 334 42 332 36 C338 36 342 40 344 46 Z" fill="#FFFFFF" fill-opacity=".8"/>
               <path d="M344 42 C350 42 354 38 356 32 C350 32 346 36 344 42 Z" fill="#FFFFFF" fill-opacity=".8"/>
             </g>
-            <g transform="translate(252 43.9) scale(-0.58 0.58)" fill="none" stroke="#5C7188" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+            <g transform="translate(252 43.9) scale(-0.58 0.58)" fill="none" stroke="#5A8494" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
               <path d="M7.6 38 C5.8 38 4.5 36.6 4.5 34.4 C4.5 31.8 3.9 29.4 4.3 27.2 C4.6 25.2 5.3 24.4 5.3 22.6 C5.3 20.8 3.4 19.8 2.6 17.2 C2.0 16.0 1.7 14.0 1.9 12.4 C2.0 11.4 2.1 10.4 2.3 9.5 C2.4 7.6 2.8 5.2 3.6 3.4 C4.0 2.2 4.6 1.7 5.4 1.9 C6.0 2.1 6.5 2.6 7.0 3.4 C7.8 4.5 8.6 5.5 9.5 6.3 C10.4 6.6 11.4 6.7 12.2 6.3 C13.1 5.5 13.8 4.4 14.3 3.2 C14.7 2.1 15.3 1.5 16.1 1.7 C16.8 1.9 17.3 2.5 17.6 3.4 C18.2 5.0 18.5 6.7 18.6 8.6 C18.9 10.0 19.4 11.4 19.4 12.8 C19.5 15.6 18.4 18.2 17.9 20.8 C17.9 22.4 21.2 22.0 24.4 23.4 C27.8 24.9 31.6 26.6 32.6 30.6 C33.4 33.8 32.8 37.5 29.2 38.0 L18.8 38 C17.8 38.0 17.2 36.7 16.2 36.7 C15.2 36.7 14.6 38.0 13.0 38.0 L7.6 38 Z"/>
             </g>
-            <g opacity=".3" fill="#F68E09">
+            <g opacity=".3" fill="#4F8275">
               <circle cx="386" cy="28" r="2.4"/>
               <circle cx="396" cy="40" r="1.6"/>
             </g>
@@ -1378,6 +1381,7 @@
     <section id="faq" aria-labelledby="faq-title">
       <div class="wrap">
         <div class="sec-head center">
+          <span class="sec-kicker">도움말</span>
           <h2 id="faq-title">자주 묻는 질문</h2>
           <p>문의 전에 많이 궁금해하시는 내용을 모았습니다.</p>
         </div>

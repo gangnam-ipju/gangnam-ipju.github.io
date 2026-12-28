@@ -1,8 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="강남입주청소 로고">
-  <rect width="64" height="64" rx="17" fill="#22364F"/>
-  <path d="M13 31.5 L32 15.5 L51 31.5" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M19.5 29.5 V48 H44.5 V29.5" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32 24.2 L33.7 29.5 L39 31.2 L33.7 32.9 L32 38.2 L30.3 32.9 L25 31.2 L30.3 29.5 Z" fill="#F68E09"/>
-  <circle cx="45.5" cy="20.5" r="2.4" fill="#F68E09"/>
-  <circle cx="51" cy="26.5" r="1.5" fill="#F68E09" opacity=".8"/>
+  <defs>
+    <linearGradient id="gnTile" x1="10" y1="4" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C7E94"/>
+      <stop offset="1" stop-color="#174B5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="url(#gnTile)"/>
+  <path d="M12.5 32.5 L32 15.5 L51.5 32.5" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.5 29.5 V48.5 H45.5 V29.5" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="25.5" y="33" width="13" height="11.5" rx="1.8" fill="#E3F3F8"/>
+  <path d="M32 33 V44.5 M25.5 38.75 H38.5" stroke="#1F5F73" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="46.5" cy="19.5" r="4.3" fill="#F4E3BF"/>
+  <circle cx="52.5" cy="26" r="1.6" fill="#F4E3BF" opacity=".85"/>
 </svg>
