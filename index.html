@@ -1788,6 +1788,25 @@
           busy = true;
           sendingState = true;
           submitted = true;
+          // 텔레그램 실시간 알림(1초) — FormSubmit 전송과 병렬로 보내요.
+          // 여기서 실패해도 기존 FormSubmit 접수는 그대로 진행되므로 접수에 지장이 없어요.
+          try {
+            fetch('https://lead-notify.ieumseon.workers.dev/notify', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              keepalive: true,
+              body: JSON.stringify({
+                site: '강남입주청소',
+                size: data.size,
+                symptom: data.symptom,
+                area: data.area,
+                phone: data.phone,
+                when: data.when,
+                photo_count: data.file ? 1 : 0,
+                photo_name: data.file ? (data.file.name || '') : ''
+              })
+            }).catch(function () {});
+          } catch (e) {}
           if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = '사진을 안전하게 보내는 중이에요…'; }
           photoForm.setAttribute('aria-busy', 'true');
           if (sendingText) sendingText.innerHTML = '<strong>사진을 안전하게 보내는 중이에요…</strong> 조금만 기다려 주세요. 접수 서버가 붐빌 때는 최대 수십 초 걸릴 수 있어요.';
