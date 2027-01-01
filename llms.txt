@@ -47,3 +47,9 @@
 - 이 사이트의 가이드 글은 AI의 도움을 받아 정리한 참고용 안내입니다. 실제 작업 범위와 비용은 현장 상태와 사진을 확인한 뒤 안내합니다.
 - 문의는 [초간편 사진 접수 폼](https://gangnam-ipju.github.io/#photo-form)을 이용해 주세요.
 - 배경 이미지는 햇살 드는 집 분위기의 분위기용 이미지이며, 실제 시공 사진이 아닙니다.
+
+## 사이트 데이터
+- [전체 내용 (llms-full.txt)](https://gangnam-ipju.github.io/llms-full.txt): 서비스 범위·30초 예상 확인 기준·가이드 4편 요약과 전체 자주 묻는 질문
+- [가이드 목록 JSON (posts.json)](https://gangnam-ipju.github.io/guide/posts.json): 발행된 가이드 글 메타(최신순)
+- [가이드 RSS](https://gangnam-ipju.github.io/guide/rss.xml): 발행된 가이드 글 최신순 피드
+- [sitemap.xml](https://gangnam-ipju.github.io/sitemap.xml)

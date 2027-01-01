@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>강남입주청소 입주청소 가이드</title>
+    <link>https://gangnam-ipju.github.io/guide/</link>
+    <atom:link href="https://gangnam-ipju.github.io/guide/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>입주·이사·거주 청소를 맡기기 전에 확인할 내용을 하나씩 정리한 강남입주청소 가이드입니다.</description>
+    <language>ko</language>
+    <copyright>© 2026 강남입주청소</copyright>
+    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0900</lastBuildDate>
+    <image>
+      <url>https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg</url>
+      <title>강남입주청소 입주청소 가이드</title>
+      <link>https://gangnam-ipju.github.io/guide/</link>
+    </image>
+    <item>
+      <title>베란다 곰팡이, 결로부터 막는 순서</title>
+      <link>https://gangnam-ipju.github.io/guide/veranda-mold-condensation/</link>
+      <guid isPermaLink="true">https://gangnam-ipju.github.io/guide/veranda-mold-condensation/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>위생</category>
+      <dc:creator>강남입주청소</dc:creator>
+      <description><![CDATA[<p>겨울 베란다 결로와 곰팡이가 생기는 이유, 국토교통부가 안내하는 발코니 환기·습도 관리, 곰팡이 제거 방법과 다시 생기지 않게 막는 순서를 정리했어요.</p>
+<p><a href="https://gangnam-ipju.github.io/guide/veranda-mold-condensation/">전체 글 읽기 →</a></p>]]></description>
+    </item>
+    <item>
+      <title>새집증후군, 환기만으로 될까요</title>
+      <link>https://gangnam-ipju.github.io/guide/saejip-syndrome-ventilation/</link>
+      <guid isPermaLink="true">https://gangnam-ipju.github.io/guide/saejip-syndrome-ventilation/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>위생</category>
+      <dc:creator>강남입주청소</dc:creator>
+      <description><![CDATA[<p>새집증후군의 원인과 증상, 환경부가 안내하는 환기 방법과 베이크아웃 순서, 입주 전에 확인할 실내공기질 측정 결과까지 정리했어요. 입주청소와 환기를 어떤 순서로 하면 좋은지도 살펴보세요.</p>
+<p><a href="https://gangnam-ipju.github.io/guide/saejip-syndrome-ventilation/">전체 글 읽기 →</a></p>]]></description>
+    </item>
+    <item>
+      <title>입주청소와 거주청소, 무엇이 다른가요</title>
+      <link>https://gangnam-ipju.github.io/guide/ipju-vs-geoju/</link>
+      <guid isPermaLink="true">https://gangnam-ipju.github.io/guide/ipju-vs-geoju/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>입주 준비</category>
+      <dc:creator>강남입주청소</dc:creator>
+      <description><![CDATA[<p>입주청소와 거주청소, 이사청소가 무엇이 다른지 짐의 유무와 작업 시점, 범위를 기준으로 정리했어요. 우리 집에 맞는 청소를 고르는 세 가지 질문과 견적 전에 확인할 점까지 살펴보세요.</p>
+<p><a href="https://gangnam-ipju.github.io/guide/ipju-vs-geoju/">전체 글 읽기 →</a></p>]]></description>
+    </item>
+    <item>
+      <title>입주청소, 맡기기 전에 확인할 다섯 가지</title>
+      <link>https://gangnam-ipju.github.io/guide/ipju-before-checklist/</link>
+      <guid isPermaLink="true">https://gangnam-ipju.github.io/guide/ipju-before-checklist/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
+      <category>입주 준비</category>
+      <dc:creator>강남입주청소</dc:creator>
+      <description><![CDATA[<p>입주청소를 맡기기 전에 확인할 다섯 가지를 정리했어요. 공급면적 기준, 포함 범위, 추가 비용, 일정과 인원, 다시 손볼 수 있는 기간까지 견적 전에 순서대로 확인해 보세요.</p>
+<p><a href="https://gangnam-ipju.github.io/guide/ipju-before-checklist/">전체 글 읽기 →</a></p>]]></description>
+    </item>
+  </channel>
+</rss>
