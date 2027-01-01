@@ -16,6 +16,9 @@
   <meta property="og:url" content="https://gangnam-ipju.github.io/" />
   <meta property="og:image" content="https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg" />
   <meta property="og:image:alt" content="햇살이 드는 깨끗한 빈 거실 — 강남입주청소 분위기 이미지" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg" />
   <meta name="twitter:title" content="강남입주청소 | 입주·이사·거주 청소" />
@@ -30,10 +33,20 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://gangnam-ipju.github.io/#website",
+        "name": "강남입주청소",
+        "url": "https://gangnam-ipju.github.io/",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://gangnam-ipju.github.io/#business" }
+      },
+      {
         "@type": "LocalBusiness",
         "@id": "https://gangnam-ipju.github.io/#business",
         "name": "강남입주청소",
         "url": "https://gangnam-ipju.github.io/",
+        "logo": { "@type": "ImageObject", "url": "https://gangnam-ipju.github.io/assets/logo.svg" },
+        "image": "https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg",
         "description": "서울 강남·서초·송파 입주·이사·거주 청소. 사진 한 장으로 평수와 상태를 확인해 방문 전에 예상 비용부터 안내합니다.",
         "founder": { "@type": "Person", "name": "황충범" },
         "areaServed": [
