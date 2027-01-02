@@ -22,6 +22,7 @@
 - [입주청소와 거주청소, 무엇이 다른가요](https://gangnam-ipju.github.io/guide/ipju-vs-geoju/): 입주청소·이사청소·거주청소의 차이와 우리 집에 맞는 청소를 고르는 기준
 - [새집증후군, 환기만으로 될까요](https://gangnam-ipju.github.io/guide/saejip-syndrome-ventilation/): 새집증후군의 원인과 증상, 환경부가 안내하는 환기 방법·베이크아웃 순서, 입주 전에 확인할 실내공기질 측정 결과
 - [베란다 곰팡이, 결로부터 막는 순서](https://gangnam-ipju.github.io/guide/veranda-mold-condensation/): 겨울 베란다 결로가 생기는 이유, 국토교통부가 안내하는 환기·습도 관리, 곰팡이 제거 방법과 다시 생기지 않게 막는 순서
+- [강남구 입주청소, 사진 한 장으로 먼저 확인하세요](https://gangnam-ipju.github.io/guide/gangnamgu-ipju/): 강남구 아파트·오피스텔·빌라에서 사진으로 먼저 보는 곳, 견적서에서 확인할 네 가지, 사진 찍는 요령과 준비 체크리스트
 - [초간편 사진 접수 폼](https://gangnam-ipju.github.io/#photo-form): 청소할 곳 사진 한 장과 간단한 상황만 남기면 됩니다
 
 ## 자주 묻는 질문
@@ -49,7 +50,7 @@
 - 배경 이미지는 햇살 드는 집 분위기의 분위기용 이미지이며, 실제 시공 사진이 아닙니다.
 
 ## 사이트 데이터
-- [전체 내용 (llms-full.txt)](https://gangnam-ipju.github.io/llms-full.txt): 서비스 범위·30초 예상 확인 기준·가이드 4편 요약과 전체 자주 묻는 질문
+- [전체 내용 (llms-full.txt)](https://gangnam-ipju.github.io/llms-full.txt): 서비스 범위·30초 예상 확인 기준·가이드 5편 요약과 전체 자주 묻는 질문
 - [가이드 목록 JSON (posts.json)](https://gangnam-ipju.github.io/guide/posts.json): 발행된 가이드 글 메타(최신순)
 - [가이드 RSS](https://gangnam-ipju.github.io/guide/rss.xml): 발행된 가이드 글 최신순 피드
 - [sitemap.xml](https://gangnam-ipju.github.io/sitemap.xml)

@@ -7,12 +7,22 @@
     <description>입주·이사·거주 청소를 맡기기 전에 확인할 내용을 하나씩 정리한 강남입주청소 가이드입니다.</description>
     <language>ko</language>
     <copyright>© 2026 강남입주청소</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:00:00 +0900</lastBuildDate>
     <image>
       <url>https://gangnam-ipju.github.io/assets/hero-sunlit-living.jpg</url>
       <title>강남입주청소 입주청소 가이드</title>
       <link>https://gangnam-ipju.github.io/guide/</link>
     </image>
+    <item>
+      <title>강남구 입주청소, 사진 한 장으로 먼저 확인하세요</title>
+      <link>https://gangnam-ipju.github.io/guide/gangnamgu-ipju/</link>
+      <guid isPermaLink="true">https://gangnam-ipju.github.io/guide/gangnamgu-ipju/</guid>
+      <pubDate>Sat, 02 Jan 2027 18:00:00 +0900</pubDate>
+      <category>입주 준비</category>
+      <dc:creator>강남입주청소</dc:creator>
+      <description><![CDATA[<p>강남구 입주청소를 알아볼 때 먼저 확인할 것들을 정리했어요. 강남구 아파트·오피스텔·빌라에서 먼저 볼 곳, 견적서에서 확인할 네 가지, 사진 찍는 요령까지 차분히 안내해 드려요.</p>
+<p><a href="https://gangnam-ipju.github.io/guide/gangnamgu-ipju/">전체 글 읽기 →</a></p>]]></description>
+    </item>
     <item>
       <title>베란다 곰팡이, 결로부터 막는 순서</title>
       <link>https://gangnam-ipju.github.io/guide/veranda-mold-condensation/</link>
